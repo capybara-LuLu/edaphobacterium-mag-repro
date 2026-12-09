@@ -1,0 +1,6 @@
+genome_id	family	genus	species	completeness	contamination	primary_cluster	secondary_cluster	cluster_members	comparison_algorithm	GTDBTk_classification
+SRR32466021_bin.8	f__Casimicrobiaceae	g__PALSA-1003	s__	96.7	3.98	1434	1434_1	5	fastANI	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Casimicrobiaceae;g__PALSA-1003;s__
+SRR32466022_bin.6	f__Casimicrobiaceae	g__PALSA-1003	s__	97.68	1	1434	1434_1	5	fastANI	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Casimicrobiaceae;g__PALSA-1003;s__
+SRR32466025_bin.17	f__Casimicrobiaceae	g__PALSA-1003	s__	96.44	1.31	1434	1434_1	5	fastANI	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Casimicrobiaceae;g__PALSA-1003;s__
+SRR32466031_bin.1	f__Casimicrobiaceae	g__PALSA-1003	s__	100	1.57	1434	1434_1	5	fastANI	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Casimicrobiaceae;g__PALSA-1003;s__
+SRR32466052_bin.2	f__Casimicrobiaceae	g__PALSA-1003	s__	93.92	0.27	1434	1434_1	5	fastANI	d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Casimicrobiaceae;g__PALSA-1003;s__

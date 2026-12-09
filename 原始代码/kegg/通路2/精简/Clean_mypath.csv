@@ -1,0 +1,371 @@
+pathway,KO,亚基,名称,备注,reaction,SRR32466021_bin.8,SRR32466022_bin.6,SRR32466025_bin.17,SRR32466031_bin.1,SRR32466052_bin.2,GCA_003153475.1,GCA_005882995.1,GCA_005883655.1,GCA_005888865.1,GCA_005888955.1,GCA_005889025.1,GCA_017880805.1,GCA_030854785.1,GCA_030948305.1,GCA_030948365.1,GCA_035262745.1,GCA_035280325.1,GCA_035499135.1,GCA_035501215.1,GCA_035501595.1,GCA_035515295.1,GCA_035543635.1,GCA_035544935.1,GCA_035568975.1,GCA_035607385.1,GCA_035623155.1,GCA_035937235.1,GCA_035937415.1,GCA_035939595.1,GCA_035996965.1,GCA_036269335.1,GCA_036270955.1,GCA_036380055.1,GCA_036382945.1,GCA_036395475.1,GCA_036491495.1,GCA_036491555.1,GCA_036493675.1,GCA_036506975.1,GCA_036786505.1,GCA_039933695.1,GCA_039934835.1,GCA_040005035.1,GCA_040005975.1,GCA_041493285.1
+Glycolysis / Gluconeogenesis,K07404,pgl,6-phosphogluconolactonase [EC:3.1.1.31],,"D-Glucono-1,5-lactone-6P→D-gluconate-6P",0,1,0,0,0,0,1,0,1,1,1,0,1,0,1,1,0,0,0,1,1,0,0,1,0,0,2,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Glycolysis / Gluconeogenesis,K01690,edd,phosphogluconate dehydratase [EC:4.2.1.12],,D-gluconate-6P→2-Dehydro-3-deoxy-D-gluconate-6P,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,0,1,0,0,1,1,1,0,1,1,0,0,0,0,1,1
+Glycolysis / Gluconeogenesis,K00033,PGD​​、gnd、gntZ,6-phosphogluconate dehydrogenase [EC:1.1.1.44 1.1.1.343],,D-gluconate-6P→D-Ribose-5P,1,1,1,1,1,1,1,1,1,0,1,2,1,1,1,1,1,1,1,2,1,1,1,1,2,1,1,1,2,1,1,1,1,1,2,1,1,2,1,1,1,1,1,1,1
+Glycolysis / Gluconeogenesis,K06151,E1.1.99.3A,gluconate 2-dehydrogenase alpha chain [EC:1.1.99.3],,D-Gluconate↔2-Dehydro-D-gluconate,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,2,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0
+Glycolysis / Gluconeogenesis,K06152,E1.1.99.3G,gluconate 2-dehydrogenase gamma chain [EC:1.1.99.3],,D-Gluconate↔2-Dehydro-D-gluconate,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Glycolysis / Gluconeogenesis,K00851,idnK，gntK,gluconokinase [EC:2.7.1.12],,D-Gluconate→D-gluconate-6P,1,1,1,1,1,1,2,1,1,0,1,1,1,1,1,2,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,2,1,1,1
+Glycolysis / Gluconeogenesis,K00874,kdgK,2-dehydro-3-deoxygluconokinase [EC:2.7.1.45],,2-Dehydro-3-deoxy-D-gluconate→2-Dehydro-3-deoxy-D-gluconate-6P,1,1,1,1,1,2,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,0,1,2,1,1,1,1,1,1,1,1,1,0,2,1,1,1,1,0,2,1,1,1,1
+Glycolysis / Gluconeogenesis,K01810,"GPI, pgi",glucose-6-phosphate isomerase [EC:5.3.1.9],,β-D-Glucose-6P↔α-D-Glucose-6P,1,1,1,1,1,1,2,1,1,1,1,2,1,1,1,1,1,1,0,2,2,1,1,1,2,2,1,1,2,2,1,1,1,1,2,1,2,2,1,0,2,2,0,1,0
+Glycolysis / Gluconeogenesis,K00034,gdh,glucose 1-dehydrogenase [EC:1.1.1.47],,"β-D-Glucose↔D-Glucono-1,5-lactone",2,2,2,2,2,1,1,2,0,0,0,0,1,1,0,1,1,1,1,1,1,0,2,0,0,3,4,1,1,0,1,0,1,1,3,0,1,0,2,0,0,2,1,0,0
+Glycolysis / Gluconeogenesis,K00845,glk,glucokinase [EC:2.7.1.2],,α-D-Glucose→α-D-Glucose-6P,0,0,0,1,0,0,1,0,1,1,1,1,1,1,1,1,1,0,1,1,2,1,1,2,1,1,2,0,1,1,1,1,0,3,1,0,1,1,1,1,0,0,1,1,1
+Glycolysis / Gluconeogenesis,K01835,pgm,phosphoglucomutase [EC:5.4.2.2],NA,α-D-Glucose-1P↔α-D-Glucose-6P,1,1,1,1,1,1,1,3,2,1,1,2,1,0,1,2,0,0,1,1,1,1,2,1,1,2,2,0,1,2,0,0,0,2,2,1,1,2,0,0,1,1,1,2,1
+Glycolysis / Gluconeogenesis,K01810,"GPI, pgi",glucose-6-phosphate isomerase [EC:5.3.1.9],NA,α-D-Glucose-6P↔D-Fructose-6P,1,1,1,1,1,1,2,1,1,1,1,2,1,1,1,1,1,1,0,2,2,1,1,1,2,2,1,1,2,2,1,1,1,1,2,1,2,2,1,0,2,2,0,1,0
+Glycolysis / Gluconeogenesis,K21071,pfk，pfp,diphosphate-dependent phosphofructokinase [EC:2.7.1.90],,"D-Fructose-6P↔D-Fructose-1,6P2",1,2,1,1,1,2,1,1,1,1,1,2,1,1,0,1,1,1,0,1,1,1,1,1,1,1,1,1,1,2,1,1,1,2,1,1,1,1,1,0,1,1,0,1,1
+Glycolysis / Gluconeogenesis,K00850,"pfkA, PFK",6-phosphofructokinase 1 [EC:2.7.1.11],NA,"D-Fructose-6P→D-Fructose-1,6P2",0,1,0,0,0,2,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Glycolysis / Gluconeogenesis,K01623,ALDO,"fructose-bisphosphate aldolase, class I [EC:4.1.2.13]",NA,"D-Fructose-1,6P2↔Glycerone-P+Glyceraldehyde-3P",1,1,1,1,1,0,1,1,1,0,1,2,1,1,0,1,0,1,1,1,1,1,0,1,0,2,1,1,1,0,0,0,1,1,0,2,0,0,1,1,0,1,0,0,1
+Glycolysis / Gluconeogenesis,K01803,"TPI, tpiA",triosephosphate isomerase (TIM) [EC:5.3.1.1],NA,Glycerone-P↔Glyceraldehyde-3P,1,1,1,1,1,0,1,1,0,1,1,1,1,1,0,1,1,1,1,1,1,0,2,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,1,1,0,1
+Glycolysis / Gluconeogenesis,K00134,"GAPDH, gapA",glyceraldehyde 3-phosphate dehydrogenase (phosphorylating) [EC:1.2.1.12],NA,"Glyceraldehyde-3P↔Glycerate-1,3P2",1,1,1,1,1,1,2,1,1,1,1,1,1,1,2,1,1,1,2,1,1,0,1,1,1,1,2,1,1,1,1,1,1,1,1,0,1,1,2,1,2,1,1,1,0
+Glycolysis / Gluconeogenesis,K00927,PGK,phosphoglycerate kinase [EC:2.7.2.3],NA,"Glycerate-1,3P2↔Glycerate-3P",1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,0,2,1,1,1,1,1,1,2,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1
+Glycolysis / Gluconeogenesis,K01834,"PGAM, gpmA","2,3-bisphosphoglycerate-dependent phosphoglycerate mutase [EC:5.4.2.11]",NA,Glycerate-3P↔Glycerate-2P,1,1,1,1,1,0,1,0,1,0,1,0,0,0,0,2,0,0,1,1,1,1,0,0,0,1,0,0,1,0,0,0,0,1,1,0,2,0,1,0,0,1,1,0,0
+Glycolysis / Gluconeogenesis,K01689,"ENO1_2_3, eno",enolase 1/2/3 [EC:4.2.1.11],NA,"Glycerate-2P↔	
+Phosphoenolpyruvate",1,1,2,1,1,0,4,1,0,2,4,2,1,1,0,1,1,2,2,2,2,2,1,2,1,1,2,1,2,2,1,2,2,2,2,1,2,1,3,0,1,2,1,1,1
+Glycolysis / Gluconeogenesis,K00873,"PK, pyk",pyruvate kinase [EC:2.7.1.40],NA,Phosphoenolpyruvate→Pyruvate,1,1,1,1,1,1,5,3,1,1,2,1,1,0,1,1,1,2,1,1,1,0,2,1,2,2,2,1,1,1,1,1,1,1,1,0,1,1,1,1,1,2,1,1,1
+Glycolysis / Gluconeogenesis,K01006,ppdK,"pyruvate, orthophosphate dikinase [EC:2.7.9.1]",,Phosphoenolpyruvate↔Pyruvate,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Glycolysis / Gluconeogenesis,K01007,"pps, ppsA","pyruvate, water dikinase [EC:2.7.9.2]",,Phosphoenolpyruvate↔Pyruvate,1,3,2,2,3,1,3,1,2,1,1,2,0,1,0,1,0,2,0,2,3,1,3,2,1,3,2,2,2,1,1,1,2,3,3,1,1,1,2,0,1,2,1,1,3
+Glycolysis / Gluconeogenesis,K01596,E4.1.1.32、pckA、PCK,phosphoenolpyruvate carboxykinase (GTP) [EC:4.1.1.32],"=DISPIMG(""ID_3339593DC7AD4118A13A86A99D616D3B"",1)",Oxaloacetate↔Phosphoenolpyruvate,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0,1,1,0,1,1,1,1,2,1,1,1,1,1,1,1,1,2,0,0,1,1,1,1
+Pyruvate Metabilism,K00174,"korA, oorA, oforA",2-oxoacid ferredoxin oxidoreductase subunit alpha [EC:1.2.7.11],（不用画？）,Pyruvate→Acetyl-CoA,3,2,2,4,3,1,1,0,1,1,1,3,1,1,1,1,1,2,3,1,3,1,3,1,1,2,2,1,1,1,1,1,3,2,1,3,1,1,1,1,1,1,1,1,2
+Pyruvate Metabilism,K00175,"korB, oorB, oforB",2-oxoacid ferredoxin oxidoreductase subunit beta[EC:1.2.7.11],（不用画？）,Pyruvate→Acetyl-CoA,4,3,3,3,2,1,1,0,1,1,1,4,1,1,1,1,1,3,3,1,3,1,3,2,1,3,1,1,1,1,1,1,4,3,3,3,1,1,1,1,1,1,1,1,2
+Pyruvate Metabilism,K00016,LDH，ldh,L-lactate dehydrogenase [EC:1.1.1.27],"=DISPIMG(""ID_1B0E98B6559B4D37B89E470FBAAFD82F"",1)",Pyruvate↔l-lactate,1,1,1,1,1,2,0,1,1,1,1,2,1,0,1,2,1,1,1,1,1,3,1,3,0,2,1,1,1,1,2,1,1,1,1,2,1,2,1,0,1,1,1,1,1
+Pyruvate Metabilism,K00029,maeB,malate dehydrogenase (oxaloacetate-decarboxylating)(NADP+) [EC:1.1.1.40],,Pyruvate↔(S)-Malate,2,2,2,2,2,2,3,2,1,1,3,2,1,0,1,2,1,2,2,2,2,1,4,2,1,2,2,1,4,1,1,1,2,1,2,3,1,1,2,1,1,1,1,1,2
+Pyruvate Metabilism,K01595,ppc,phosphoenolpyruvate carboxylase [EC:4.1.1.31],NA,Phosphoenolpyruvate→Oxaloacetate,1,1,1,1,1,1,1,2,1,1,0,1,1,2,1,1,0,0,0,1,1,0,2,1,1,1,1,1,1,1,1,1,0,0,1,1,1,0,1,1,1,1,1,2,0
+Pyruvate Metabilism,K00024,mdh,malate dehydrogenase [EC:1.1.1.37],,Oxaloacetate↔(S)-Malate,1,1,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1
+Pyruvate Metabilism,K00163,aceE,pyruvate dehydrogenase E1 component [EC:1.2.4.1],NA,Pyruvate+ThPP→2-Hydroxyethyl-ThPP,1,1,1,1,1,1,3,1,3,0,3,1,1,0,1,2,1,3,1,3,2,1,4,3,1,2,5,1,1,1,1,1,2,1,1,1,3,1,1,1,1,3,1,1,1
+Pyruvate Metabilism,K00163,aceE,pyruvate dehydrogenase E1 component [EC:1.2.4.1],NA,2-Hydroxyethyl-ThPP+Lipoamide-E→ThPP+S-Acetyldihydrolipoamide-E,1,1,1,1,1,1,3,1,3,0,3,1,1,0,1,2,1,3,1,3,2,1,4,3,1,2,5,1,1,1,1,1,2,1,1,1,3,1,1,1,1,3,1,1,1
+Pyruvate Metabilism,K00382,"DLD, lpd, pdhD",dihydrolipoyl dehydrogenase [EC:1.8.1.4],NA,Lipoamide-E↔Dihydrolipoamide-E,3,2,2,2,2,3,3,2,3,1,5,3,1,4,1,3,3,4,2,5,3,4,6,4,4,4,5,2,4,3,4,3,3,2,3,3,2,3,4,2,2,3,2,5,2
+Pyruvate Metabilism,K00627,"DLAT, aceF, pdhC",pyruvate dehydrogenase E2 component (dihydrolipoyllysine-residue acetyltransferase) [EC:2.3.1.12],NA,S-Acetyl-dihydrolipoamide-E↔Dihydrolipoamide+Acetyl-CoA,1,3,0,1,1,2,2,2,2,3,1,2,1,2,1,1,2,3,2,5,3,1,2,2,4,6,4,1,1,2,0,2,2,4,3,1,1,2,1,0,2,2,1,1,2
+Pyruvate Metabilism,K00625,pta,phosphate acetyltransferase [EC:2.3.1.8],NA,Acetyl-CoA↔Acetyl-P,4,4,4,4,3,2,1,1,1,1,1,1,1,2,1,2,1,3,3,3,2,2,1,1,1,4,1,2,2,1,1,2,2,2,3,3,1,1,2,1,1,1,1,1,0
+Pyruvate Metabilism,K00925,ackA,acetate kinase [EC:2.7.2.1],NA,Acetyl-P↔Acetate,2,5,2,2,1,1,2,2,0,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,2,2,2,3,2,1,1,2,1,5,1,3,0,1,1,1,1,1,0,1,0
+Pyruvate Metabilism,K01895,"ACSS1_2, acs",acetyl-CoA synthetase [EC:6.2.1.1],NA,Acetyl-CoA↔Acetyladenylate,2,3,3,3,4,5,4,2,2,2,2,2,1,2,1,3,1,2,2,2,3,2,3,2,2,3,5,1,2,2,2,2,2,4,3,2,3,2,3,1,2,2,2,2,4
+Pyruvate Metabilism,K01895,"ACSS1_2, acs",acetyl-CoA synthetase [EC:6.2.1.1],NA,Acetyladenylate↔Acetate,2,3,3,3,4,5,4,2,2,2,2,2,1,2,1,3,1,2,2,2,3,2,3,2,2,3,5,1,2,2,2,2,2,4,3,2,3,2,3,1,2,2,2,2,4
+Pyruvate Metabilism,K00128,ALDH,aldehyde dehydrogenase (NAD+) [EC:1.2.1.3],（4亮1.找师姐问问）师姐说可以,Acetate↔Acetaldehyde,1,3,1,1,1,2,3,2,2,2,2,4,2,3,1,2,2,3,2,3,3,2,2,6,3,8,6,2,2,1,1,1,3,3,2,2,2,2,4,0,1,2,2,2,2
+Pyruvate Metabilism,K01638,"aceB, glcB",malate synthase [EC:2.3.3.9],,Acetyl-CoA→(S)-Malate,2,2,2,1,1,1,2,0,0,1,1,0,1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,0,1,1,1,1,0
+Pyruvate Metabilism,K00626,"ACAT, atoB",acetyl-CoA C-acetyltransferase [EC:2.3.1.9],,Acetyl-CoA→Acetoacetyl-COA,6,7,6,6,7,6,11,8,6,7,10,5,4,7,5,8,6,6,7,7,7,8,6,9,8,10,10,7,8,7,8,7,6,8,11,5,7,7,9,5,7,7,7,8,5
+Pyruvate Metabilism,K01649,"leuA, IMS",2-isopropylmalate synthase [EC:2.3.3.13],"=DISPIMG(""ID_99876F15DDFD497AB7484D4B9E861BC3"",1)",Acetyl-CoA↔3-Carboxy-3-hydroxy-4-methylpentanoate,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,1,1,1,2,1,1,2,1,1,1,1,1,1,1,2,1,1,1,1,1,0,1,1,2,1
+Pyruvate Metabilism,K01962,accA,acetyl-CoA carboxylase carboxyl transferase subunit alpha [EC:6.4.1.2 2.1.3.15],链接Fatty acid biosynthesis,Acetyl-CoA↔Malonyl-CoA,1,1,1,1,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,2,1,1,1,1,1,1,1,2,1,1,1,1,1,2,1,1,1,2
+Citrate Cycle (TCA) Cycle,K01647,"CS, gltA",citrate synthase [EC:2.3.3.1],NA,Acetyl-CoA+Oxaloacetate↔ Citrate,1,1,1,1,2,1,1,1,1,1,2,2,1,1,1,1,3,2,2,2,3,0,1,1,1,5,1,2,2,1,1,1,1,3,2,1,1,1,2,1,1,1,0,1,0
+Citrate Cycle (TCA) Cycle,K01659,prpC,2-methylcitrate synthase [EC:2.3.3.5],,Acetyl-CoA+Oxaloacetate↔ Citrate,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,1,1,1,1,1,2,1,1,1,1,1,1,2,2,1,1,1,2,1,1,1,0,1,1
+Citrate Cycle (TCA) Cycle,K01681,ACO,aconitate hydratase [EC:4.2.1.3],NA,Citrate↔Isocitrate,1,1,2,0,1,4,1,1,1,1,1,0,1,1,0,2,0,1,1,1,2,2,2,1,1,1,2,0,0,2,1,2,1,1,1,1,1,2,1,0,1,2,1,1,1
+Citrate Cycle (TCA) Cycle,K00031,"IDH1, IDH2, icd",isocitrate dehydrogenase [EC:1.1.1.42],NA,Isocitrate↔2-Oxoglutarate,1,1,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,0,1,1,0,1,1,1,1,1
+Citrate Cycle (TCA) Cycle,K00164,"OGDH, sucA",2-oxoglutarate dehydrogenase E1 component [EC:1.2.4.2],NA,2-Oxoglutarate→Succinyl-CoA,1,1,1,1,1,2,1,2,2,3,3,1,2,1,0,1,2,1,1,2,2,1,2,2,2,1,1,2,2,2,2,1,2,2,2,1,1,1,2,0,3,1,1,1,1
+Citrate Cycle (TCA) Cycle,K00658,"DLST, sucB",2-oxoglutarate dehydrogenase E2 component (dihydrolipoamide succinyltransferase) [EC:2.3.1.61],NA,2-Oxoglutarate→Succinyl-CoA,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,2,1,1,1,1,0,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1
+Citrate Cycle (TCA) Cycle,K00382,"DLD, lpd, pdhD",dihydrolipoyl dehydrogenase [EC:1.8.1.4],NA,2-Oxoglutarate→Succinyl-CoA,3,2,2,2,2,3,3,2,3,1,5,3,1,4,1,3,3,4,2,5,3,4,6,4,4,4,5,2,4,3,4,3,3,2,3,3,2,3,4,2,2,3,2,5,2
+Citrate Cycle (TCA) Cycle,K00175,"korB, oorB, oforB",2-oxoglutarate[EC:1.2.7.3],,2-Oxoglutarate↔Succinyl-CoA,4,3,3,3,2,1,1,0,1,1,1,4,1,1,1,1,1,3,3,1,3,1,3,2,1,3,1,1,1,1,1,1,4,3,3,3,1,1,1,1,1,1,1,1,2
+Citrate Cycle (TCA) Cycle,K01902,sucD,succinyl-CoA synthetase alpha subunit [EC:6.2.1.5],NA,Succinyl-CoA↔Succinate,1,1,1,1,1,1,1,2,1,0,2,1,0,1,0,1,1,2,1,1,1,0,1,0,1,0,1,0,0,0,1,1,1,1,1,0,1,0,2,1,0,0,0,1,1
+Citrate Cycle (TCA) Cycle,K01903,sucC,succinyl-CoA synthetase beta subunit [EC:6.2.1.5],NA,Succinyl-CoA↔Succinate,1,1,1,1,1,1,0,1,1,0,3,1,0,1,0,2,3,2,1,1,1,1,2,0,1,0,2,0,0,0,2,1,1,1,1,0,1,1,2,1,1,1,0,1,1
+Citrate Cycle (TCA) Cycle,K00239,"sdhA, frdA",succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1],NA,Succinate↔Fumarate,3,3,4,4,2,3,2,4,1,2,2,2,1,1,2,2,2,2,2,2,3,2,2,2,2,2,2,1,2,1,2,2,3,2,1,2,2,2,3,1,2,2,1,2,0
+Citrate Cycle (TCA) Cycle,K00240,"sdhB, frdB",succinate dehydrogenase iron-sulfur subunit [EC:1.3.5.1],NA,Succinate↔Fumarate,1,2,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,0,1,2,1,1,1,1,1,1,1,1,2,3,1,2,1,1,1,0,1,1,0,1,0
+Citrate Cycle (TCA) Cycle,K00241,"sdhC, frdC",succinate dehydrogenase cytochrome b subunit,NA,Succinate↔Fumarate,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,0,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,0,1,1,0,1,0
+Citrate Cycle (TCA) Cycle,K01679,"E4.2.1.2B, fumC, FH","fumarate hydratase, class II [EC:4.2.1.2]",NA,Fumarate↔(s)-Malate,2,2,2,1,1,0,3,1,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,2,0,1,2,1,1,0,1,1,1,1,1,0,1,1,1,0,0,1,1,1,2
+Citrate Cycle (TCA) Cycle,K00024,mdh,malate dehydrogenase [EC:1.1.1.37],NA,Malate↔Oxaloacetate,1,1,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Pentose Phosphate Pathway,K00615,"E2.2.1.1, tktA, tktB",transketolase [EC:2.2.1.1],NA,D-Fructose-6P+D-Glyceraldehyde-3P↔D-Xylulose-5P+D-Erythrose-4P,1,1,1,1,1,1,3,1,3,1,3,2,1,0,1,2,1,1,1,2,1,0,2,2,3,1,2,1,2,1,1,1,2,2,3,1,2,2,1,0,1,5,1,1,1
+Pentose Phosphate Pathway,K00615,"E2.2.1.1, tktA, tktB",transketolase [EC:2.2.1.1],NA,D-Glyceraldehyde-3P+D-Sedoheptulose-7P↔D-Xylulose-5P+D-Ribose-5P,1,1,1,1,1,1,3,1,3,1,3,2,1,0,1,2,1,1,1,2,1,0,2,2,3,1,2,1,2,1,1,1,2,2,3,1,2,2,1,0,1,5,1,1,1
+Pentose Phosphate Pathway,K01783,"rpe, tktRPE",ribulose-phosphate 3-epimerase [EC:5.1.3.1],NA,D-Xylulose-5P↔D-Ribulose-5P,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1
+Pentose Phosphate Pathway,K01807,rpiA,ribose 5-phosphate isomerase A [EC:5.3.1.6],NA,D-Ribulose-5P↔D-Ribose-5P,1,1,1,1,1,1,1,0,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1
+Pentose Phosphate Pathway,K00948,"PRPS, prsA",ribose-phosphate pyrophosphokinase [EC:2.7.6.1],NA,D-Ribose-5P↔PRPP,1,1,1,1,1,3,1,1,1,2,1,3,0,1,1,2,1,2,1,2,2,1,1,1,1,2,1,1,1,1,1,1,2,2,1,1,1,1,1,1,1,1,1,1,4
+Pentose Phosphate Pathway,K01835,pgm,phosphoglucomutase [EC:5.4.2.2],NA,D-Ribose-5P↔Ribose-1P,1,1,1,1,1,1,1,3,2,1,1,2,1,0,1,2,0,0,1,1,1,1,2,1,1,2,2,0,1,2,0,0,0,2,2,1,1,2,0,0,1,1,1,2,1
+Pentose Phosphate Pathway,K15778,pmm-pgm,phosphoglucomutase [EC:5.4.2.2],,D-Ribose-5P↔Ribose-1P,1,1,1,1,1,1,1,2,1,1,2,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,1,1,1,1,1,0,2,1,1,0,1,2,1,2,1
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Starch and Sucrose Metabolism,K01187,malZ,alpha-glucosidase [EC:3.2.1.20],NA,Sucrose→D-fructose+D-Glucose / Maltose→D-Glucose,1,1,1,1,1,0,1,1,1,3,0,0,0,1,1,2,1,1,1,2,0,1,4,2,0,3,1,0,1,0,1,1,0,1,1,1,2,0,2,2,1,1,0,0,0
+Starch and Sucrose Metabolism,K00705,malQ,4-alpha-glucanotransferase [EC:2.4.1.25],,Maltose→D-Glucose+Amylose,1,1,1,1,1,2,1,2,1,2,3,0,0,2,1,1,3,0,1,1,1,1,1,1,3,2,2,0,1,2,2,2,1,1,2,1,1,2,2,1,2,1,0,0,0
+Starch and Sucrose Metabolism,K00847,"E2.7.1.4, scrK",fructokinase [EC:2.7.1.4],NA,Dfructose→D-Fructose-6P,1,2,3,2,1,0,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,2,2,1,1,2,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,1,1,1
+Starch and Sucrose Metabolism,K00845,glk,glucokinase [EC:2.7.1.2],NA,D-Glucose→D-Glucose-6P,0,0,0,1,0,0,1,0,1,1,1,1,1,1,1,1,1,0,1,1,2,1,1,2,1,1,2,0,1,1,1,1,0,3,1,0,1,1,1,1,0,0,1,1,1
+Starch and Sucrose Metabolism,K05350,bglB,beta-glucosidase [EC:3.2.1.21],,Cellodextrin→D-Glucose,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,1,1,0,0,1,1,1,1,2,1,0,0,0,1,2,2,1,0,1,1,1,1,1,1,0,0,0,0,0,0
+Starch and Sucrose Metabolism,K05350,bglB,beta-glucosidase [EC:3.2.1.21],,β-D-Glucoside→D-Glucose,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,1,1,0,0,1,1,1,1,2,1,0,0,0,1,2,2,1,0,1,1,1,1,1,1,0,0,0,0,0,0
+Starch and Sucrose Metabolism,K00963,UGP2、galU、galF,UTP--glucose-1-phosphate uridylyltransferase [EC:2.7.7.9],,α-D-Glucose-1P→UDP-glucose,1,1,1,2,0,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Starch and Sucrose Metabolism,K00697,otsA,trehalose 6-phosphate synthase [EC:2.4.1.15 2.4.1.347],,UDP-glucose→Trehalose-6P,1,1,1,1,1,1,1,1,1,1,2,0,0,0,0,1,1,1,1,1,2,1,0,1,2,1,2,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1
+Starch and Sucrose Metabolism,K01087,otsB,trehalose 6-phosphate phosphatase [EC:3.1.3.12],,Trehalose-6P→Trehalose,1,1,1,1,1,1,1,1,1,0,2,0,0,0,0,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Starch and Sucrose Metabolism,K13057,treT,trehalose synthase [EC:2.4.1.245],,D-Glucose→Trehalose,3,2,2,2,2,0,0,0,2,0,0,0,1,0,0,1,0,2,0,2,0,1,0,0,0,1,0,0,1,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0
+Starch and Sucrose Metabolism,K00700,"GBE1, glgB","1,4-alpha-glucan branching enzyme [EC:2.4.1.18]",,Amylose→Starch;Glycogen,2,2,3,2,2,1,1,2,1,1,2,0,0,2,1,1,1,0,2,1,2,2,3,2,2,1,1,0,1,1,1,1,1,2,1,2,1,2,1,1,1,1,0,1,1
+Starch and Sucrose Metabolism,K01214,ISA，trX,isoamylase [EC:3.2.1.68],,Starch;Glycogen→Maltodextrin,1,1,1,2,1,1,1,1,2,1,1,0,0,1,1,0,2,0,1,2,2,1,1,1,1,1,1,0,1,1,2,1,0,2,1,1,1,1,1,0,2,1,0,1,0
+Starch and Sucrose Metabolism,K06044,treY，glgY,(1->4)-alpha-D-glucan 1-alpha-D-glucosylmutase [EC:5.4.99.15],,Maltodextrin↔Maltooligosyltrehalose,1,1,1,1,1,2,1,2,1,2,3,0,0,2,1,1,3,0,2,1,1,1,1,1,3,0,2,0,0,2,2,2,1,1,2,1,1,2,2,1,2,1,0,1,0
+Starch and Sucrose Metabolism,K01236,"treZ, glgZ",maltooligosyltrehalose trehalohydrolase [EC:3.2.1.141],,Maltooligosyltrehalose→Trehalose,1,1,1,1,1,1,1,1,1,1,2,0,0,1,1,1,1,0,1,1,2,1,2,2,1,1,1,0,1,1,1,1,0,2,1,1,1,1,1,0,2,1,0,1,0
+Starch and Sucrose Metabolism,K00688,PYG，glgP,glycogen phosphorylase [EC:2.4.1.1],,Starch;Glycogen→α-D-Glucose-1P,1,1,1,1,2,1,1,2,1,1,2,0,0,1,1,1,0,0,1,1,1,1,1,1,1,3,1,0,1,0,1,0,0,4,1,1,1,0,1,0,0,1,0,0,2
+Starch and Sucrose Metabolism,K16147,glgE,starch synthase (maltosyl-transferring) [EC:2.4.99.16],,α-Maltose-1P→Amylose,1,1,1,1,1,1,2,1,1,1,1,0,0,2,1,1,2,0,2,1,1,0,1,1,2,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Nitrogen Metabolism,K00368,nirK,nitrite reductase (NO-forming) [EC:1.7.2.1],NA,Nitrite→Nitric Oxide,1,1,1,1,1,1,1,0,1,1,1,0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,1,0,0
+Nitrogen Metabolism,K01455,E3.5.1.49,formamidase [EC:3.5.1.49],NA,Formamide→Formate+Ammonia,1,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,2,0,1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Nitrogen Metabolism,K01501,E3.5.5.1,nitrilase [EC:3.5.5.1],NA,Nitrile→Ammonia,3,2,4,1,2,2,1,2,1,1,1,2,1,1,1,1,2,1,1,2,1,1,2,2,1,1,2,1,1,2,3,3,1,2,1,2,1,2,3,1,3,1,1,2,2
+Nitrogen Metabolism,K01915,"glnA, GLUL",glutamine synthetase [EC:6.3.1.2],NA,"Ammonia→L-Glutamine, L-Glutameta→L-Glutamine？？？",2,2,2,2,2,3,2,2,2,2,3,2,2,2,1,2,2,2,3,2,2,1,2,3,2,2,2,3,2,2,2,2,2,2,1,2,2,2,2,1,3,2,2,2,2
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Sulfur Metabolism,K00955,cysNC,bifunctional enzyme CysN/CysC [EC:2.7.7.4 2.7.1.25],,Sulfate→APS,1,1,1,2,1,1,2,0,1,1,1,3,1,0,0,1,1,1,0,1,1,1,0,0,1,0,0,1,1,3,1,1,1,1,1,0,0,1,1,0,2,1,1,2,2
+Sulfur Metabolism,K00957,cysD,sulfate adenylyltransferase subunit 2 [EC:2.7.7.4],,Sulfate→APS,2,2,2,2,2,1,2,1,2,1,1,3,3,0,0,2,1,1,0,1,1,3,2,1,1,1,2,1,1,3,2,2,1,1,1,0,1,1,1,0,3,0,2,1,1
+Sulfur Metabolism,K00955,cysNC,bifunctional enzyme CysN/CysC [EC:2.7.7.4 2.7.1.25],,APS→PAPS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Sulfur Metabolism,K00390,cysH,phosphoadenosine phosphosulfate reductase [EC:1.8.4.8 1.8.4.10],,PAPS→Sulfite,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Sulfur Metabolism,K15762,"tmoC, tbuB, touC",toluene monooxygenase system ferredoxin subunit,,Methane-sulfonate→Sulfite,1,1,1,1,0,0,0,0,0,1,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0
+Sulfur Metabolism,K04091,"ssuD, msuD",alkanesulfonate monooxygenase [EC:1.14.14.5 1.14.14.34],,Methane-sulfonate→Sulfite,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sulfur Metabolism,K15551,tauA,taurine transport system substrate-binding protein,ABC,Taurine(extracellular)→Taurine,2,1,1,1,1,1,1,1,2,1,1,2,1,1,3,1,1,1,1,2,1,1,0,1,1,2,2,1,1,1,1,1,1,2,1,2,0,1,1,1,0,0,0,1,2
+Sulfur Metabolism,K03119,tauD,taurine dioxygenase [EC:1.14.11.17],,Taurine→Sulfte,1,2,1,1,1,1,3,2,1,2,1,1,1,1,1,3,1,1,2,0,1,1,1,3,1,2,1,1,0,0,0,2,1,0,2,2,2,1,2,0,1,3,2,0,1
+Sulfur Metabolism,K04091,"ssuD, msuD",alkanesulfonate monooxygenase [EC:1.14.14.5 1.14.14.34],,Alkane-sulfonate→Sulfte,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sulfur Metabolism,K01011,"TST, MPST, sseA",thiosulfate/3-mercaptopyruvate sulfurtransferase [EC:2.8.1.1 2.8.1.2],NA,Thiosulfate→Sulfite,2,2,2,2,2,2,1,1,2,2,3,2,1,0,0,1,2,1,1,1,2,2,0,1,3,1,1,2,2,2,3,3,1,1,4,1,1,2,2,1,3,1,2,2,2
+Sulfur Metabolism,K00640,cysE,serine O-acetyltransferase [EC:2.3.1.30],,L-Serine→O-Acetyl-L-serine,1,1,1,1,0,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,2,1,1,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1
+Sulfur Metabolism,K01738,cysK,cysteine synthase [EC:2.5.1.47],,O-Acetyl-L-serine+Sulfide→Acetate,1,1,1,1,0,1,2,1,1,1,1,0,1,0,0,1,1,0,2,0,1,2,0,2,2,0,3,0,0,0,1,2,0,0,2,0,0,1,2,0,1,1,0,1,1
+Sulfur Metabolism,K01739,metB,cystathionine gamma-synthase [EC:2.5.1.48],,Sulfide+0-Suecinyl-L-homoserine→Succinate+L-Homocysteine,3,3,3,3,3,2,3,3,2,3,3,2,3,1,0,3,3,2,2,2,2,3,1,3,4,2,2,2,3,2,2,2,2,2,3,1,2,2,3,1,3,2,2,2,2
+Sulfur Metabolism,K10764,metZ,O-succinylhomoserine sulfhydrylase [EC:2.5.1.-],,Sulfide+0-Suecinyl-L-homoserine→Succinate+L-Homocysteine,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sulfur Metabolism,K00641,metX,homoserine O-acetyltransferase/O-succinyltransferase [EC:2.3.1.31 2.3.1.46],,L-Homoserine→0-Suecinyl-L-homoserine,1,1,1,1,1,0,2,3,2,2,2,1,1,0,0,2,1,1,1,2,1,2,1,2,1,1,3,1,2,1,1,1,1,1,2,1,2,1,2,1,1,2,2,1,1
+Sulfur Metabolism,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+PHOSPHONATE AND PHOSPHINATE METABOLISM,K06165,phnH,alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnH [EC:2.7.8.37],,Methylphosphonate→a-D-Ribose 1-methylphosphonate 5-triphosphate,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PHOSPHONATE AND PHOSPHINATE METABOLISM,K06162,phnM,alpha-D-ribose 1-methylphosphonate 5-triphosphate diphosphatase [EC:3.6.1.63],,α-D-Ribose 1-methylphosphonate 5-triphosphate→α-D-Ribose 1-methylphosphonate 5-phosphate,0,1,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PHOSPHONATE AND PHOSPHINATE METABOLISM,K06163,phnJ,alpha-D-ribose 1-methylphosphonate 5-phosphate C-P lyase [EC:4.7.1.1],,"α-D-Ribose 1-methylphosphonate 5-phosphate→α-D-Ribose1,2-cyclic phosphate5-phosphate+Methane",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PHOSPHONATE AND PHOSPHINATE METABOLISM,K03430,phnW,2-aminoethylphosphonate-pyruvate transaminase [EC:2.6.1.37],？？问师姐,2-Aminoethylphosphonate→Phosphonoacetaldehyde,1,1,1,1,1,1,1,0,0,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,2,1,1,2,1,1,1,1,1,1,2,1,1,1,1,0,1,1,0,1,1
+PHOSPHONATE AND PHOSPHINATE METABOLISM,K05306,phnX,phosphonoacetaldehyde hydrolase [EC:3.11.1.1],,Phosphonoacetaldehyde→Acetaldehyde,1,1,1,1,1,0,0,1,1,1,0,0,1,0,0,0,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,1,3,0,0,0,1,0,0,0,0,0,1
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Oxidative Phosrhorylation,K00330,nuoA,NADH-quinone oxidoreductase subunit A [EC:7.1.1.2],,NADH→NAD++H+,2,2,2,2,2,0,1,1,0,1,0,2,1,1,0,1,1,2,2,2,2,2,2,2,1,1,2,1,2,1,1,2,2,1,0,2,1,1,1,0,0,1,1,0,1
+Oxidative Phosrhorylation,K00331,nuoB,NADH-quinone oxidoreductase subunit B [EC:7.1.1.2],,NADH→NAD++H+,2,2,2,2,2,1,2,1,2,1,0,2,1,1,0,2,1,2,3,3,2,2,2,2,1,1,2,1,2,1,1,1,2,2,0,2,1,1,1,0,0,1,1,0,1
+Oxidative Phosrhorylation,K00332,nuoC,NADH-quinone oxidoreductase subunit C [EC:7.1.1.2],,NADH→NAD++H+,2,2,2,2,2,1,1,1,1,1,0,2,1,1,0,1,1,2,2,2,2,2,2,2,1,1,1,1,2,1,1,1,2,1,0,2,1,1,1,0,0,1,1,0,1
+Oxidative Phosrhorylation,K00333,nuoD,NADH-quinone oxidoreductase subunit D [EC:7.1.1.2],,NADH→NAD++H+,2,2,2,2,3,1,1,0,1,1,1,2,1,1,0,1,1,3,2,3,3,2,2,2,2,1,1,1,2,2,1,1,2,1,0,2,1,1,1,0,0,1,1,0,1
+Oxidative Phosrhorylation,K00334,nuoE,NADH-quinone oxidoreductase subunit E [EC:7.1.1.2],,NADH→NAD++H+,3,3,3,3,3,2,2,1,0,1,2,2,2,1,0,2,2,3,3,2,2,1,2,2,2,2,2,2,3,2,2,2,3,1,1,2,2,2,3,1,1,1,2,1,0
+Oxidative Phosrhorylation,K00335,nuoF,NADH-quinone oxidoreductase subunit F [EC:7.1.1.2],,NADH→NAD++H+,3,2,2,2,2,1,1,1,1,1,1,2,1,2,0,1,1,2,2,2,2,2,2,2,1,1,2,1,2,1,1,1,2,1,0,3,1,1,1,1,1,2,1,1,1
+Oxidative Phosrhorylation,K00336,nuoG,NADH-quinone oxidoreductase subunit G [EC:7.1.1.2],,NADH→NAD++H+,3,2,2,2,2,2,1,2,1,1,1,3,1,1,0,1,2,2,2,2,2,3,2,3,2,1,2,1,2,1,1,2,2,1,0,2,1,1,2,1,1,2,1,1,1
+Oxidative Phosrhorylation,K00337,nuoH,NADH-quinone oxidoreductase subunit H [EC:7.1.1.2],,NADH→NAD++H+,3,2,2,2,2,1,0,1,1,1,1,2,1,0,0,1,1,2,2,2,2,1,3,2,1,1,1,1,2,1,1,1,2,1,0,2,1,1,2,1,0,1,0,1,2
+Oxidative Phosrhorylation,K00338,nuoI,NADH-quinone oxidoreductase subunit I [EC:7.1.1.2],,NADH→NAD++H+,3,2,2,2,2,1,1,2,1,0,1,2,1,0,0,1,1,2,2,3,3,1,2,2,1,1,2,1,2,1,1,1,2,2,0,2,1,1,2,1,0,1,0,1,1
+Oxidative Phosrhorylation,K00339,nuoJ,NADH-quinone oxidoreductase subunit J [EC:7.1.1.2],,NADH→NAD++H+,3,2,2,2,2,1,1,1,0,1,1,2,1,0,0,1,1,2,2,2,2,1,2,2,1,1,1,1,2,2,1,1,2,1,0,2,2,1,1,0,0,1,0,1,1
+Oxidative Phosrhorylation,K00340,nuoK,NADH-quinone oxidoreductase subunit K [EC:7.1.1.2],,NADH→NAD++H+,3,2,2,2,2,1,1,1,0,1,1,2,1,0,0,1,1,2,2,2,2,1,2,2,1,1,1,1,2,1,0,1,2,1,0,2,1,1,1,0,0,1,0,1,1
+Oxidative Phosrhorylation,K00341,nuoL,NADH-quinone oxidoreductase subunit L [EC:7.1.1.2],,NADH→NAD++H+,3,2,2,2,3,1,1,1,1,2,1,2,1,0,0,1,1,2,2,2,2,1,3,2,2,1,1,1,2,1,1,1,2,1,1,2,1,1,1,0,1,1,0,1,1
+Oxidative Phosrhorylation,K00342,nuoM,NADH-quinone oxidoreductase subunit M [EC:7.1.1.2],,NADH→NAD++H+,2,2,2,2,2,1,1,1,2,1,1,2,1,0,0,1,1,2,2,2,2,1,1,2,2,1,1,1,2,1,1,1,3,1,1,2,1,1,1,0,1,1,0,2,1
+Oxidative Phosrhorylation,K00343,nuoN,NADH-quinone oxidoreductase subunit N [EC:7.1.1.2],,NADH→NAD++H+,2,2,2,2,2,1,1,1,2,1,1,2,1,0,0,1,1,2,2,2,2,1,1,2,2,1,1,1,2,1,1,1,2,1,1,2,1,1,1,1,1,1,0,1,1
+Oxidative Phosrhorylation,K00239,"sdhA, frdA",succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1],NA,Succinate dehydrigenase / Fumarate reductase,3,3,4,4,2,3,2,4,1,2,2,2,1,1,2,2,2,2,2,2,3,2,2,2,2,2,2,1,2,1,2,2,3,2,1,2,2,2,3,1,2,2,1,2,0
+Oxidative Phosrhorylation,K00240,"sdhB, frdB",succinate dehydrogenase iron-sulfur subunit [EC:1.3.5.1],NA,Succinate dehydrigenase / Fumarate reductase,1,2,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,0,1,2,1,1,1,1,1,1,1,1,2,3,1,2,1,1,1,0,1,1,0,1,0
+Oxidative Phosrhorylation,K00241,"sdhC, frdC",succinate dehydrogenase cytochrome b subunit,NA,Succinate dehydrigenase / Fumarate reductase,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,0,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,0,1,1,0,1,0
+Oxidative Phosrhorylation,K00242,"sdhD, frdD",succinate dehydrogenase membrane anchor subunit,,Succinate dehydrigenase / Fumarate reductase,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,2,1,1,1,1,1,2,2,1,1,1,1,2,0,1,1,0,1,0
+Oxidative Phosrhorylation,K00411,"UQCRFS1, RIP1, petA",ubiquinol-cytochrome c reductase iron-sulfur subunit [EC:7.1.1.8],,Cytochrome c reductase,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,1,1,1,1,1,1,0,1,0,1,1,2,0,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1,0
+Oxidative Phosrhorylation,K00412,"CYTB, petB",ubiquinol-cytochrome c reductase cytochrome b subunit,,Cytochrome c reductase,1,2,1,1,1,1,1,1,0,2,1,1,0,0,0,2,1,1,1,1,1,0,1,0,1,1,2,0,0,0,1,1,1,1,0,1,0,1,1,1,0,1,2,1,0
+Oxidative Phosrhorylation,K00413,"CYC1, CYT1, petC",ubiquinol-cytochrome c reductase cytochrome c1 subunit,,Cytochrome c reductase,1,1,1,1,1,1,1,1,0,1,1,1,0,0,0,1,1,1,1,1,1,0,1,0,1,1,1,0,0,0,0,1,1,1,0,1,0,1,1,1,0,1,0,1,0
+Oxidative Phosrhorylation,K02257,"COX10, ctaB, cyoE",heme o synthase [EC:2.5.1.141],NA,Cytochrome c oxidase,2,2,1,1,1,2,1,0,2,1,2,0,1,0,0,3,1,3,1,1,1,2,0,1,1,1,0,1,2,1,1,1,1,1,2,0,1,1,1,2,1,1,0,1,2
+Oxidative Phosrhorylation,K02259,"COX15, ctaA",heme a synthase [EC:1.17.99.9],NA,Cytochrome c oxidase,1,1,1,1,1,2,1,0,1,0,1,1,1,0,1,1,1,2,1,1,1,1,1,1,1,2,3,1,1,1,1,1,1,2,3,1,1,1,1,0,1,0,1,1,2
+Oxidative Phosrhorylation,K02274,"coxA, ctaD",cytochrome c oxidase subunit I [EC:7.1.1.9],NA,Cytochrome c oxidase,1,2,1,1,1,2,2,4,3,3,4,1,1,0,0,3,2,3,1,2,2,1,1,4,2,3,2,2,3,2,1,2,1,2,5,1,2,5,5,1,0,2,1,1,2
+Oxidative Phosrhorylation,K02275,"coxB, ctaC",cytochrome c oxidase subunit II [EC:7.1.1.9],NA,Cytochrome c oxidase,1,2,1,1,1,1,3,3,5,2,4,1,1,0,0,5,2,3,2,3,2,1,1,5,1,4,4,2,3,1,1,2,1,1,4,1,1,4,3,1,0,1,0,0,3
+Oxidative Phosrhorylation,K02276,"coxC, ctaE",cytochrome c oxidase subunit III [EC:7.1.1.9],NA,Cytochrome c oxidase,2,4,2,1,1,3,3,3,4,3,3,1,1,0,0,3,2,2,1,1,1,1,2,5,2,3,4,3,4,1,2,1,1,1,1,1,1,2,3,1,0,1,1,1,1
+Oxidative Phosrhorylation,K00425,cydA,cytochrome bd ubiquinol oxidase subunit I [EC:7.1.1.7],NA,Cytochrome c oxidase,1,1,1,1,1,0,4,1,1,2,1,1,1,1,0,1,2,2,1,2,1,1,1,3,2,0,3,1,2,1,1,0,1,1,0,0,1,1,1,0,1,2,1,2,1
+Oxidative Phosrhorylation,K00426,cydB,cytochrome bd ubiquinol oxidase subunit II [EC:7.1.1.7],NA,Cytochrome c oxidase,1,1,1,1,1,0,3,1,2,3,2,1,0,1,0,1,1,2,1,2,1,1,0,1,1,1,3,1,2,1,1,0,1,1,1,0,1,1,1,0,1,2,1,1,1
+Oxidative Phosrhorylation,K02111,"ATPF1A, atpA",F-type H+/Na+-transporting ATPase subunit alpha [EC:7.1.2.2 7.2.2.1],NA,F-type ATPase,2,1,1,1,1,2,1,1,0,1,2,1,0,0,1,1,1,1,0,1,2,1,1,1,3,2,1,1,1,1,1,1,1,2,1,1,1,1,3,1,1,1,1,1,1
+Oxidative Phosrhorylation,K02112,"ATPF1B, atpD",F-type H+/Na+-transporting ATPase subunit beta [EC:7.1.2.2 7.2.2.1],NA,F-type ATPase,2,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,2,1,0,1,2,1,1,1,2,2,2,1,1,1,1,1,1,2,2,1,1,1,1,1,1,2,1,1,1
+Oxidative Phosrhorylation,K02113,"ATPF1D, atpH",F-type H+-transporting ATPase subunit delta,NA,F-type ATPase,2,1,1,1,1,1,1,1,0,0,1,1,0,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0
+Oxidative Phosrhorylation,K02114,"ATPF1E, atpC",F-type H+-transporting ATPase subunit epsilon,NA,F-type ATPase,1,1,1,1,1,0,1,1,1,1,1,1,1,0,1,1,1,1,0,1,2,1,1,1,2,2,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,2,0
+Oxidative Phosrhorylation,K02115,"ATPF1G, atpG",F-type H+-transporting ATPase subunit gamma,NA,F-type ATPase,2,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,1,2,1,1,1,2,2,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1
+Oxidative Phosrhorylation,K02108,"ATPF0A, atpB",F-type H+-transporting ATPase subunit a,NA,F-type ATPase,2,1,1,1,1,1,1,1,0,0,1,1,0,0,1,1,1,1,0,1,2,1,1,1,1,2,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1
+Oxidative Phosrhorylation,K02109,"ATPF0B, atpF",F-type H+-transporting ATPase subunit b,NA,F-type ATPase,2,1,1,1,1,1,1,1,0,0,1,1,0,0,1,1,1,1,0,1,2,1,1,1,1,2,1,1,1,1,1,1,1,2,1,2,1,1,1,0,1,1,1,1,0
+Oxidative Phosrhorylation,K02110,"ATPF0C, atpE",F-type H+-transporting ATPase subunit c,NA,F-type ATPase,2,1,1,1,1,1,1,1,0,0,1,1,0,0,1,1,1,1,0,1,2,1,1,1,1,2,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Fatty Acid Biosynthesis,K01962,accA,acetyl-CoA carboxylase carboxyl transferase subunit alpha [EC:6.4.1.2 2.1.3.15],NA,"Type Ⅱ FAS - Bacteria, Plants",1,1,1,1,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,2,1,1,1,1,1,1,1,2,1,1,1,1,1,2,1,1,1,2
+Fatty Acid Biosynthesis,K02160,accB,acetyl-CoA carboxylase biotin carboxyl carrier protein,NA,"Type Ⅱ FAS - Bacteria, Plants",1,1,1,1,1,1,1,2,2,2,2,1,1,1,0,1,1,1,1,1,1,1,1,2,1,1,1,1,2,1,1,1,1,2,2,2,1,1,2,0,0,1,1,1,1
+Fatty Acid Biosynthesis,K01961,accC,"acetyl-CoA carboxylase, biotin carboxylase subunit [EC:6.4.1.2 6.3.4.14]",NA,"Type Ⅱ FAS - Bacteria, Plants",1,1,1,1,1,1,1,2,1,2,1,1,1,1,0,1,1,1,1,1,1,1,1,2,1,1,1,1,2,1,1,1,1,2,2,1,1,1,2,0,1,1,1,1,1
+Fatty Acid Biosynthesis,K01963,accD,acetyl-CoA carboxylase carboxyl transferase subunit beta [EC:6.4.1.2 2.1.3.15],NA,"Type Ⅱ FAS - Bacteria, Plants",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,1,2,1
+Fatty Acid Biosynthesis,K00645,"fabD, MCAT, MCT1",[acyl-carrier-protein] S-malonyltransferase [EC:2.3.1.39],NA,"Type Ⅱ FAS - Bacteria, Plants",1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,2,1,1,1,1,1,0,1,1,0,1,2,1,2,1,1,1,1,1,1,1,1
+Fatty Acid Biosynthesis,K00648,fabH,3-oxoacyl-[acyl-carrier-protein] synthase III [EC:2.3.1.180],NA,"Type Ⅱ FAS - Bacteria, Plants",1,1,1,1,1,2,1,1,1,1,2,1,1,1,1,1,1,0,0,1,1,1,1,1,1,1,2,1,1,0,1,1,0,1,1,1,1,1,1,1,1,1,1,2,1
+Fatty Acid Biosynthesis,K09458,"fabF, OXSM, CEM1",3-oxoacyl-[acyl-carrier-protein] synthase II [EC:2.3.1.179],NA,"Type Ⅱ FAS - Bacteria, Plants",3,3,3,3,3,2,2,2,3,3,3,2,2,1,1,3,3,2,1,3,3,2,3,2,3,4,4,2,2,1,2,3,1,3,3,2,4,3,3,2,3,4,3,5,2
+Fatty Acid Biosynthesis,K00059,"fabG, OAR1",3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100],NA,"Type Ⅱ FAS - Bacteria, Plants",10,9,10,10,9,8,9,6,7,8,9,6,6,5,1,9,5,7,5,10,9,7,11,12,8,14,8,7,10,6,7,8,6,11,16,5,7,10,10,5,7,8,8,6,9
+Fatty Acid Biosynthesis,K02372,fabZ,3-hydroxyacyl-[acyl-carrier-protein] dehydratase [EC:4.2.1.59],NA,"Type Ⅱ FAS - Bacteria, Plants",1,1,1,1,1,1,1,1,1,1,1,2,1,0,1,2,1,1,1,0,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,0,2,1,1,1
+Fatty Acid Biosynthesis,K00208,fabI,enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10],NA,"Type Ⅱ FAS - Bacteria, Plants",3,3,3,3,2,1,2,0,0,1,1,1,0,1,0,2,1,3,3,2,2,2,2,2,1,3,1,0,1,1,1,1,3,1,1,3,1,1,2,0,2,1,1,1,1
+Fatty Acid Biosynthesis,K01897,"ACSL, fadD",long-chain acyl-CoA synthetase [EC:6.2.1.3],NA,"Type Ⅱ FAS - Bacteria, Plants",5,5,6,5,5,5,8,5,4,5,4,5,4,2,5,4,4,4,4,8,7,5,5,4,2,8,5,7,5,2,3,2,5,7,5,5,2,5,7,3,2,6,3,3,6
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Nucleotide metabolism,K00088,"IMPDH, guaB",IMP dehydrogenase [EC:1.1.1.205],NA,Purine metabolism,1,1,1,1,1,0,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,2,1,1,2,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1
+Nucleotide metabolism,K01951,"guaA, GMPS",GMP synthase (glutamine-hydrolysing) [EC:6.3.5.2],NA,Purine metabolism,1,1,1,2,1,1,2,2,1,2,2,1,1,1,1,1,1,2,2,1,2,1,2,1,2,1,3,2,1,2,1,1,1,2,1,1,1,1,2,0,1,1,0,1,1
+Nucleotide metabolism,K00942,"gmk, GUK1",guanylate kinase [EC:2.7.4.8],NA,Purine metabolism,2,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,2,1,1,1,1,0,1,1,1,1,1,1,1,1,0,1,1,1,0,1,1,0,1,1
+Nucleotide metabolism,K00940,"ndk, NME",nucleoside-diphosphate kinase [EC:2.7.4.6],NA,Purine metabolism,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1
+Nucleotide metabolism,K00525,"E1.17.4.1A, nrdA, nrdE",ribonucleoside-diphosphate reductase alpha chain [EC:1.17.4.1],NA,Purine metabolism,3,2,2,2,2,1,2,1,4,1,1,1,0,0,0,1,0,2,1,2,2,1,3,1,1,3,1,2,1,0,1,1,3,2,2,0,1,1,1,0,0,1,1,0,1
+Nucleotide metabolism,K00526,"E1.17.4.1B, nrdB, nrdF",ribonucleoside-diphosphate reductase beta chain [EC:1.17.4.1],NA,Purine metabolism,1,1,1,1,1,1,1,2,0,0,1,1,0,0,0,1,0,2,1,1,1,0,1,1,1,1,1,1,1,0,1,1,1,1,2,0,0,1,0,1,1,1,1,0,0
+Nucleotide metabolism,K01081,E3.1.3.5,5'-nucleotidase [EC:3.1.3.5],NA,Purine metabolism,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,2,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,2
+Nucleotide metabolism,K05810,"LACC1, yfiH",purine-nucleoside/S-methyl-5'-thioadenosine phosphorylase / adenosine deaminase [EC:2.4.2.1 2.4.2.28 3.5.4.4],NA,Purine metabolism,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1
+Nucleotide metabolism,K01487,"guaD, GDA",guanine deaminase [EC:3.5.4.3],NA,Purine metabolism,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0,1,0,1,1,1,1,0,1,0,0,1,0,1,1,0,0,0,1,1,0,1,1,0,2,0,0,1,1,0,1
+Nucleotide metabolism,K01939,"purA, ADSS",adenylosuccinate synthase [EC:6.3.4.4],NA,Purine metabolism,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,2,1,1,1,1,1,2,2,1,1,1,1,1,1,1,2,1,1,1,1,0,2,0,1,2,1
+Nucleotide metabolism,K01756,"purB, ADSL",adenylosuccinate lyase [EC:4.3.2.2],NA,Purine metabolism,1,1,1,1,1,1,1,1,1,2,1,2,1,1,1,1,2,1,0,1,1,1,3,1,2,1,1,0,0,1,1,1,1,2,1,1,1,1,2,1,1,1,1,2,1
+Nucleotide metabolism,K00939,"adk, AK",adenylate kinase [EC:2.7.4.3],NA,Purine metabolism,1,1,1,1,1,1,2,1,1,0,1,1,0,1,0,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,2,0,1,1
+Nucleotide metabolism,K09903,pyrH,uridylate kinase [EC:2.7.4.22],NA,Pyrimidine metabolism,1,1,1,1,1,0,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Nucleotide metabolism,K00940,"ndk, NME",nucleoside-diphosphate kinase [EC:2.7.4.6],NA,Pyrimidine metabolism,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1
+Nucleotide metabolism,K06287,yhdE,nucleoside triphosphate pyrophosphatase [EC:3.6.1.-],NA,Pyrimidine metabolism,2,2,2,2,2,1,2,1,2,2,2,2,2,2,2,1,2,1,1,2,2,2,2,2,2,2,2,2,2,1,2,2,1,2,2,2,2,2,1,1,2,1,2,2,2
+Nucleotide metabolism,K00525,"E1.17.4.1A, nrdA, nrdE",ribonucleoside-diphosphate reductase alpha chain [EC:1.17.4.1],NA,Pyrimidine metabolism,3,2,2,2,2,1,2,1,4,1,1,1,0,0,0,1,0,2,1,2,2,1,3,1,1,3,1,2,1,0,1,1,3,2,2,0,1,1,1,0,0,1,1,0,1
+Nucleotide metabolism,K00526,"E1.17.4.1B, nrdB, nrdF",ribonucleoside-diphosphate reductase beta chain [EC:1.17.4.1],NA,Pyrimidine metabolism,1,1,1,1,1,1,1,2,0,0,1,1,0,0,0,1,0,2,1,1,1,0,1,1,1,1,1,1,1,0,1,1,1,1,2,0,0,1,0,1,1,1,1,0,0
+Nucleotide metabolism,K00560,"thyA, TYMS",thymidylate synthase [EC:2.1.1.45],NA,Pyrimidine metabolism,1,1,1,1,1,2,1,0,2,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,0,1,1,1,1,0
+Nucleotide metabolism,K00943,"tmk, DTYMK",dTMP kinase [EC:2.7.4.9],NA,Pyrimidine metabolism,1,1,1,1,1,2,1,1,1,1,1,1,1,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2
+Nucleotide metabolism,K01489,cdd,cytidine deaminase [EC:3.5.4.5],NA,Other nucleotide metabolism,1,1,1,1,0,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Nucleotide metabolism,K01937,pyrG,CTP synthase [EC:6.3.4.2],NA,Other nucleotide metabolism,1,2,3,1,1,2,1,0,1,0,0,1,1,0,0,1,1,1,1,1,1,2,1,1,1,1,2,1,1,2,1,1,1,1,1,2,1,1,0,1,1,0,2,1,0
+Nucleotide metabolism,K02825,pyrR,pyrimidine operon attenuation protein / uracil phosphoribosyltransferase [EC:2.4.2.9],NA,Other nucleotide metabolism,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1
+DNA Replication,K02338,dnaN,DNA polymerase III subunit beta [EC:2.7.7.7],NA,DNA polymerase III holoenzyme,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,0,1,1,1,0,1,1,1,1
+DNA Replication,K02342,dnaQ,DNA polymerase III subunit epsilon [EC:2.7.7.7],NA,DNA polymerase III holoenzyme,3,3,3,3,3,1,2,3,2,2,2,2,4,1,1,2,2,2,2,2,2,2,3,2,1,3,3,2,2,2,1,1,3,2,3,0,2,1,3,2,1,2,2,2,1
+DNA Replication,K02337,dnaE,DNA polymerase III subunit alpha [EC:2.7.7.7],NA,DNA polymerase III holoenzyme,1,1,1,1,1,1,2,1,0,1,1,1,1,1,0,0,1,1,1,1,1,1,2,1,1,1,2,1,1,1,1,1,2,1,2,1,1,1,1,1,2,2,2,1,1
+DNA Replication,K02343,dnaX,DNA polymerase III subunit gamma/tau [EC:2.7.7.7],NA,DNA polymerase III holoenzyme,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,2,1,0,0
+DNA Replication,K02340,holA,DNA polymerase III subunit delta [EC:2.7.7.7],NA,DNA polymerase III holoenzyme,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,0,1,2
+DNA Replication,K02341,holB,DNA polymerase III subunit delta' [EC:2.7.7.7],NA,DNA polymerase III holoenzyme,1,1,1,1,1,0,1,1,0,1,1,2,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0
+DNA Replication,K02314,dnaB,replicative DNA helicase [EC:5.6.2.3],NA,Helicase,1,1,1,1,1,1,1,2,1,2,1,1,2,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,2,1,1,1,2,1,2,1,1,1,1
+DNA Replication,K02316,dnaG,DNA primase [EC:2.7.7.101],NA,Primase,1,1,1,1,1,1,2,1,1,1,1,2,0,1,0,2,1,1,1,1,1,1,1,1,0,1,1,0,0,1,1,1,1,1,1,1,1,1,2,1,0,0,1,1,1
+DNA Replication,K03111,ssb,single-strand DNA-binding protein,NA,SSB,1,1,1,1,1,1,0,1,2,1,1,1,0,0,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0,0,1,1,1,1,0,1,1,1,1
+DNA Replication,K03469,"rnhA, RNASEH1",ribonuclease HI [EC:3.1.26.4],NA,RNaseH,1,1,1,1,1,1,1,0,1,1,0,1,1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1
+DNA Replication,K03470,rnhB,ribonuclease HII [EC:3.1.26.4],NA,RNaseH,1,1,1,1,1,1,1,1,1,1,2,1,1,0,1,0,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1
+DNA Replication,K02335,polA,DNA polymerase I [EC:2.7.7.7],NA,DNA polymerase I,2,2,2,2,1,1,2,1,3,2,2,1,2,2,2,1,2,2,1,2,2,2,3,3,1,2,2,1,2,1,1,1,4,2,2,1,2,2,2,1,1,1,1,1,1
+DNA Replication,K01972,"E6.5.1.2, ligA, ligB",DNA ligase (NAD+) [EC:6.5.1.2],NA,DNA ligase,1,1,1,1,0,1,1,1,1,0,1,1,0,1,1,1,1,2,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Nucleotide excision repair,K03701,uvrA,excinuclease ABC subunit A,NA,Prokaryotic type nucleotide excision repair,1,1,1,1,1,2,4,1,3,2,1,1,1,0,0,2,1,2,4,2,3,3,2,2,2,2,1,1,1,1,1,1,3,2,2,1,1,1,2,1,1,1,1,1,3
+Nucleotide excision repair,K03702,uvrB,excinuclease ABC subunit B,NA,Prokaryotic type nucleotide excision repair,1,1,1,1,1,0,0,3,1,2,1,1,1,0,0,0,1,1,2,1,1,2,1,1,0,1,2,1,1,0,2,1,1,1,1,1,1,1,1,0,0,1,1,1,0
+Nucleotide excision repair,K03703,uvrC,excinuclease ABC subunit C,NA,Prokaryotic type nucleotide excision repair,1,1,1,1,0,0,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1
+Nucleotide excision repair,K03657,"uvrD, pcrA",ATP-dependent DNA helicase UvrD/PcrA [EC:5.6.2.4],NA,Prokaryotic type nucleotide excision repair,2,4,4,3,2,2,3,2,3,2,2,2,2,1,2,2,1,1,2,2,2,1,1,2,3,1,1,1,2,2,2,2,1,2,3,0,0,2,2,1,2,2,2,2,1
+Nucleotide excision repair,K03723,mfd,transcription-repair coupling factor (superfamily II helicase) [EC:5.6.2.4],NA,Prokaryotic type nucleotide excision repair,1,1,1,1,1,0,1,1,1,1,2,1,1,2,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,2,1,1,1,1,1,1,2,2,1
+Nucleotide excision repair,K02335,polA,DNA polymerase I [EC:2.7.7.7],NA,Prokaryotic type nucleotide excision repair,2,2,2,2,1,1,2,1,3,2,2,1,2,2,2,1,2,2,1,2,2,2,3,3,1,2,2,1,2,1,1,1,4,2,2,1,2,2,2,1,1,1,1,1,1
+Nucleotide excision repair,K01972,"E6.5.1.2, ligA, ligB",DNA ligase (NAD+) [EC:6.5.1.2],NA,Prokaryotic type nucleotide excision repair,1,1,1,1,0,1,1,1,1,0,1,1,0,1,1,1,1,2,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Biosynthesis of amino acids,K01652,"E2.2.1.6L, ilvB, ilvG, ilvI",acetolactate synthase I/II/III large subunit [EC:2.2.1.6],NA,Pyruvate→Valine,2,2,2,2,3,3,6,8,5,5,6,7,3,4,1,5,3,4,3,2,4,5,7,10,3,10,5,2,4,2,1,1,4,4,4,5,2,2,4,5,2,7,2,3,2
+Biosynthesis of amino acids,K01653,"E2.2.1.6S, ilvH, ilvN",acetolactate synthase I/III small subunit [EC:2.2.1.6],NA,Pyruvate→Valine,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,2,0,1,1,1,1,1,1,1,1,1,1,2,0,1,1,1,1,1,1,1,1,1,1,1,0,2,1
+Biosynthesis of amino acids,K00053,ilvC,ketol-acid reductoisomerase [EC:1.1.1.86],NA,Pyruvate→Valine,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,2,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1
+Biosynthesis of amino acids,K01687,ilvD,dihydroxy-acid dehydratase [EC:4.2.1.9],NA,Pyruvate→Valine,2,2,2,2,3,1,3,1,3,2,2,2,1,0,0,1,3,2,2,2,2,1,2,1,3,1,1,1,2,2,2,2,2,2,2,1,1,2,3,1,4,2,1,2,5
+Biosynthesis of amino acids,K00826,"E2.6.1.42, ilvE",branched-chain amino acid aminotransferase [EC:2.6.1.42],NA,Pyruvate→Valine,1,1,1,1,1,1,2,1,3,1,1,1,2,1,0,1,1,2,1,1,1,2,0,1,1,1,2,1,1,1,1,1,2,1,2,2,2,1,2,1,0,2,1,1,2
+Biosynthesis of amino acids,K01649,"leuA, IMS",2-isopropylmalate synthase [EC:2.3.3.13],NA,2-Oxoisovalerate→Leucine,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,1,1,1,2,1,1,2,1,1,1,1,1,1,1,2,1,1,1,1,1,0,1,1,2,1
+Biosynthesis of amino acids,K01703,"leuC, IPMI-L",3-isopropylmalate/(R)-2-methylmalate dehydratase large subunit [EC:4.2.1.33 4.2.1.35],NA,2-Oxoisovalerate→Leucine,1,1,1,1,1,1,3,1,3,1,1,1,1,0,1,1,1,1,1,1,1,2,1,3,1,2,1,1,1,1,1,1,1,2,1,0,2,1,1,1,1,1,1,1,1
+Biosynthesis of amino acids,K01704,"leuD, IPMI-S",3-isopropylmalate/(R)-2-methylmalate dehydratase small subunit [EC:4.2.1.33 4.2.1.35],NA,2-Oxoisovalerate→Leucine,1,1,1,1,1,1,2,1,1,1,1,1,1,0,1,1,1,1,1,2,1,1,1,2,2,2,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,1,1,1
+Biosynthesis of amino acids,K00052,"leuB, IMDH",3-isopropylmalate dehydrogenase [EC:1.1.1.85],NA,2-Oxoisovalerate→Leucine,1,1,1,1,1,1,1,1,2,2,1,1,1,0,1,1,1,1,1,1,1,1,1,2,2,1,1,1,2,1,1,1,1,1,2,0,2,1,2,1,0,1,1,1,1
+Biosynthesis of amino acids,K00826,"E2.6.1.42, ilvE",branched-chain amino acid aminotransferase [EC:2.6.1.42],NA,2-Oxoisovalerate→Leucine,1,1,1,1,1,1,2,1,3,1,1,1,2,1,0,1,1,2,1,1,1,2,0,1,1,1,2,1,1,1,1,1,2,1,2,2,2,1,2,1,0,2,1,1,2
+Biosynthesis of amino acids,K00928,lysC,aspartate kinase [EC:2.7.2.4],NA,Aspartate→Lysine,1,1,1,1,1,1,1,1,0,1,2,1,0,1,0,1,1,1,0,1,1,1,0,1,1,1,2,1,1,0,1,1,0,2,1,1,1,1,1,1,1,1,0,0,0
+Biosynthesis of amino acids,K00133,asd,aspartate-semialdehyde dehydrogenase [EC:1.2.1.11],NA,Aspartate→Lysine,1,1,1,1,1,1,1,1,1,2,1,1,1,0,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,0,1,1
+Biosynthesis of amino acids,K01714,dapA,4-hydroxy-tetrahydrodipicolinate synthase [EC:4.3.3.7],NA,Aspartate→Lysine,4,4,4,4,4,4,5,6,6,4,4,7,2,5,1,3,2,3,3,5,6,4,6,5,5,2,9,4,3,5,5,4,3,4,4,5,2,5,6,3,3,5,3,4,2
+Biosynthesis of amino acids,K00215,dapB,4-hydroxy-tetrahydrodipicolinate reductase [EC:1.17.1.8],NA,Aspartate→Lysine,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,2,2,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1
+Biosynthesis of amino acids,K01778,dapF,diaminopimelate epimerase [EC:5.1.1.7],NA,Aspartate→Lysine,1,1,2,1,1,1,0,1,2,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,2,1,1,1,1,1,1,1,0,1,1,1,1,1
+Biosynthesis of amino acids,K01586,lysA,diaminopimelate decarboxylase [EC:4.1.1.20],NA,Aspartate→Lysine,1,1,1,1,1,1,2,1,1,1,1,0,1,0,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,2
+Biosynthesis of amino acids,K00928,lysC,aspartate kinase [EC:2.7.2.4],NA,Aspartate→Methionine,1,1,1,1,1,1,1,1,0,1,2,1,0,1,0,1,1,1,0,1,1,1,0,1,1,1,2,1,1,0,1,1,0,2,1,1,1,1,1,1,1,1,0,0,0
+Biosynthesis of amino acids,K00133,asd,aspartate-semialdehyde dehydrogenase [EC:1.2.1.11],NA,Aspartate→Methionine,1,1,1,1,1,1,1,1,1,2,1,1,1,0,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,0,1,1
+Biosynthesis of amino acids,K00003,hom,homoserine dehydrogenase [EC:1.1.1.3],NA,Aspartate→Methionine,3,3,2,2,2,2,2,1,0,2,1,1,1,1,1,2,2,2,1,2,2,1,1,2,2,2,2,2,2,1,1,2,1,2,1,1,1,2,3,1,1,1,1,2,2
+Biosynthesis of amino acids,K01739,metB,cystathionine gamma-synthase [EC:2.5.1.48],NA,Aspartate→Methionine,3,3,3,3,3,2,3,3,2,3,3,2,3,1,0,3,3,2,2,2,2,3,1,3,4,2,2,2,3,2,2,2,2,2,3,1,2,2,3,1,3,2,2,2,2
+Biosynthesis of amino acids,K00549,metE,5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase [EC:2.1.1.14],NA,Aspartate→Methionine,2,2,2,2,2,2,2,3,2,2,5,3,1,2,1,2,2,2,2,2,2,1,3,2,1,2,5,2,2,1,2,2,3,2,4,0,2,2,3,0,2,2,3,2,1
+Biosynthesis of amino acids,K00789,"metK, MAT",S-adenosylmethionine synthetase [EC:2.5.1.6],NA,Aspartate→Methionine,1,1,1,1,0,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,2,1,1,0,1,1,1,1,0,1,1,2,1,1,1,1,1,1,1
+Biosynthesis of amino acids,K01243,"mtnN, mtn, pfs",adenosylhomocysteine nucleosidase [EC:3.2.2.9],NA,Aspartate→Methionine,1,1,1,1,1,0,1,1,1,1,0,1,0,0,0,1,0,0,1,0,1,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0
+Biosynthesis of amino acids,K00928,lysC,aspartate kinase [EC:2.7.2.4],NA,Aspartate→Isoleucine,1,1,1,1,1,1,1,1,0,1,2,1,0,1,0,1,1,1,0,1,1,1,0,1,1,1,2,1,1,0,1,1,0,2,1,1,1,1,1,1,1,1,0,0,0
+Biosynthesis of amino acids,K00133,asd,aspartate-semialdehyde dehydrogenase [EC:1.2.1.11],NA,Aspartate→Isoleucine,1,1,1,1,1,1,1,1,1,2,1,1,1,0,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,0,1,1
+Biosynthesis of amino acids,K00003,hom,homoserine dehydrogenase [EC:1.1.1.3],NA,Aspartate→Isoleucine,3,3,2,2,2,2,2,1,0,2,1,1,1,1,1,2,2,2,1,2,2,1,1,2,2,2,2,2,2,1,1,2,1,2,1,1,1,2,3,1,1,1,1,2,2
+Biosynthesis of amino acids,K02204,thrB2,homoserine kinase type II [EC:2.7.1.39],NA,Aspartate→Isoleucine,1,1,1,1,1,0,1,1,1,1,1,1,2,1,1,1,1,1,2,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,2,1,1,1,1
+Biosynthesis of amino acids,K01733,thrC,threonine synthase [EC:4.2.3.1],NA,Aspartate→Isoleucine,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,0,1,2,1,1,1,1,1,1,1,1,1,1,1,1
+Biosynthesis of amino acids,K01754,"E4.3.1.19, ilvA, tdcB",threonine dehydratase [EC:4.3.1.19],NA,Aspartate→Isoleucine,6,5,4,4,3,4,3,2,2,1,4,2,3,1,1,3,3,2,2,3,3,2,2,2,3,4,2,3,4,2,3,3,1,3,2,1,3,3,3,2,2,3,3,3,3
+Biosynthesis of amino acids,K01652,"E2.2.1.6L, ilvB, ilvG, ilvI",acetolactate synthase I/II/III large subunit [EC:2.2.1.6],NA,Aspartate→Isoleucine,2,2,2,2,3,3,6,8,5,5,6,7,3,4,1,5,3,4,3,2,4,5,7,10,3,10,5,2,4,2,1,1,4,4,4,5,2,2,4,5,2,7,2,3,2
+Biosynthesis of amino acids,K01653,"E2.2.1.6S, ilvH, ilvN",acetolactate synthase I/III small subunit [EC:2.2.1.6],NA,Aspartate→Isoleucine,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,2,0,1,1,1,1,1,1,1,1,1,1,2,0,1,1,1,1,1,1,1,1,1,1,1,0,2,1
+Biosynthesis of amino acids,K00053,ilvC,ketol-acid reductoisomerase [EC:1.1.1.86],NA,Aspartate→Isoleucine,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,2,0,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1
+Biosynthesis of amino acids,K01687,ilvD,dihydroxy-acid dehydratase [EC:4.2.1.9],NA,Aspartate→Isoleucine,2,2,2,2,3,1,3,1,3,2,2,2,1,0,0,1,3,2,2,2,2,1,2,1,3,1,1,1,2,2,2,2,2,2,2,1,1,2,3,1,4,2,1,2,5
+Biosynthesis of amino acids,K00826,"E2.6.1.42, ilvE",branched-chain amino acid aminotransferase [EC:2.6.1.42],NA,Aspartate→Isoleucine,1,1,1,1,1,1,2,1,3,1,1,1,2,1,0,1,1,2,1,1,1,2,0,1,1,1,2,1,1,1,1,1,2,1,2,2,2,1,2,1,0,2,1,1,2
+Biosynthesis of amino acids,K01915,glnA,glutamine synthetase [EC:6.3.1.2],NA,Clutamate→Glutamine,2,2,2,2,2,3,2,2,2,2,3,2,2,2,1,2,2,2,3,2,2,1,2,3,2,2,2,3,2,2,2,2,2,2,1,2,2,2,2,1,3,2,2,2,2
+Biosynthesis of amino acids,K00620,argJ,glutamate N-acetyltransferase / amino-acid N-acetyltransferase [EC:2.3.1.35 2.3.1.1],NA,Clutamate→Ornithine,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,1,1,1,1
+Biosynthesis of amino acids,K00930,argB,acetylglutamate kinase [EC:2.7.2.8],NA,Clutamate→Ornithine,2,2,2,2,2,2,1,2,2,2,1,1,2,1,1,1,2,2,3,3,2,2,2,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,0,0,2,2,2,2
+Biosynthesis of amino acids,K00145,argC,N-acetyl-gamma-glutamyl-phosphate reductase [EC:1.2.1.38],NA,Clutamate→Ornithine,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,2,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,2,1,1,1,1,0
+Biosynthesis of amino acids,K00821,argD,acetylornithine/N-succinyldiaminopimelate aminotransferase [EC:2.6.1.11 2.6.1.17],NA,Clutamate→Ornithine,1,1,1,1,1,1,1,1,2,1,1,1,1,0,1,1,3,2,2,1,1,1,1,0,2,1,1,1,2,2,2,2,1,1,1,1,1,2,1,1,1,1,1,1,2
+Biosynthesis of amino acids,K01438,argE,acetylornithine deacetylase [EC:3.5.1.16],NA,Clutamate→Ornithine,1,1,1,1,1,2,2,1,2,1,1,1,1,0,1,1,1,1,1,1,2,1,1,1,2,1,2,1,1,1,1,1,1,1,1,1,1,1,2,1,0,1,1,1,1
+Biosynthesis of amino acids,K00620,argJ,glutamate N-acetyltransferase / amino-acid N-acetyltransferase [EC:2.3.1.35 2.3.1.1],NA,Clutamate→Ornithine,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,1,1,1,1
+Biosynthesis of amino acids,K00611,"OTC, argF, argI",ornithine carbamoyltransferase [EC:2.1.3.3],NA,Ornithine→Arginine,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,1,1,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1
+Biosynthesis of amino acids,K01755,"argH, ASL",argininosuccinate lyase [EC:4.3.2.1],NA,Ornithine→Arginine,1,2,1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,2
+Biosynthesis of amino acids,K00931,proB,glutamate 5-kinase [EC:2.7.2.11],NA,Clutamate→Proline,1,1,1,1,1,2,1,0,1,1,1,1,0,0,1,1,2,1,1,1,1,2,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,2,1,1,0,1,1,1,0
+Biosynthesis of amino acids,K00147,proA,glutamate-5-semialdehyde dehydrogenase [EC:1.2.1.41],NA,Clutamate→Proline,1,1,1,1,1,2,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,2,1,0,2,1,1,1,1
+Biosynthesis of amino acids,K00286,proC,pyrroline-5-carboxylate reductase [EC:1.5.1.2],NA,Clutamate→Proline,2,1,2,2,1,1,1,2,2,1,1,1,1,0,1,1,1,1,1,1,1,1,1,3,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,0,1,0,1,1
+Biosynthesis of amino acids,K00058,"serA, PHGDH",D-3-phosphoglycerate dehydrogenase / 2-oxoglutarate reductase [EC:1.1.1.95 1.1.1.399],NA,Glycerate-3P→Serine,6,6,5,4,4,6,6,6,6,1,5,4,3,5,1,4,6,5,3,5,5,1,6,6,4,5,6,5,6,4,3,4,4,7,2,3,3,4,4,2,2,5,4,3,5
+Biosynthesis of amino acids,K00831,"serC, PSAT1",phosphoserine aminotransferase [EC:2.6.1.52],NA,Glycerate-3P→Serine,1,1,1,1,0,1,1,1,1,0,1,1,1,0,0,1,1,1,0,1,1,0,1,1,1,1,2,1,1,1,1,1,1,1,1,0,1,1,0,0,0,1,0,1,0
+Biosynthesis of amino acids,K00600,"glyA, SHMT",glycine hydroxymethyltransferase [EC:2.1.2.1],NA,Serine→Glycine,2,1,1,1,1,2,0,0,1,0,1,1,0,0,0,1,1,1,1,1,0,1,0,0,2,1,0,1,1,0,1,1,1,0,1,0,1,2,1,0,1,1,1,1,1
+Biosynthesis of amino acids,K00640,cysE,serine O-acetyltransferase [EC:2.3.1.30],NA,Serine→Cysteine,1,1,1,1,0,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,2,1,1,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1
+Biosynthesis of amino acids,K01738,cysK,cysteine synthase [EC:2.5.1.47],NA,Serine→Cysteine,1,1,1,1,0,1,2,1,1,1,1,0,1,0,0,1,1,0,2,0,1,2,0,2,2,0,3,0,0,0,1,2,0,0,2,0,0,1,2,0,1,1,0,1,1
+Biosynthesis of amino acids,K01735,aroB,3-dehydroquinate synthase [EC:4.2.3.4],NA,Phosphoenolpyruvate→Chorisnate,0,1,0,1,1,1,1,0,1,1,2,4,1,1,0,2,1,2,2,1,1,0,0,2,1,1,1,1,1,0,1,0,1,1,1,2,1,1,1,2,1,2,1,1,1
+Biosynthesis of amino acids,K00014,aroE,shikimate dehydrogenase [EC:1.1.1.25],NA,Phosphoenolpyruvate→Chorisnate,2,2,2,2,2,1,3,1,6,1,2,1,2,1,2,4,3,4,3,3,3,3,1,2,4,7,4,2,3,3,3,3,2,7,2,2,3,3,4,0,3,4,2,4,4
+Biosynthesis of amino acids,K00891,aroK,shikimate kinase [EC:2.7.1.71],NA,Phosphoenolpyruvate→Chorisnate,1,1,1,1,1,1,1,0,1,1,2,0,1,1,0,1,3,1,0,1,1,0,0,0,1,1,1,1,1,0,1,1,1,1,0,0,1,1,1,0,1,0,1,1,0
+Biosynthesis of amino acids,K00800,aroA,3-phosphoshikimate 1-carboxyvinyltransferase [EC:2.5.1.19],NA,Phosphoenolpyruvate→Chorisnate,2,2,2,3,0,2,2,3,2,1,1,3,2,0,2,1,1,1,2,1,2,1,4,3,1,2,2,2,2,2,2,2,1,2,2,2,2,3,2,2,1,1,1,4,1
+Biosynthesis of amino acids,K01736,aroC,chorismate synthase [EC:4.2.3.5],NA,Phosphoenolpyruvate→Chorisnate,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,0,1,1,1,0,0
+Biosynthesis of amino acids,K01657,trpE,anthranilate synthase component I [EC:4.1.3.27],NA,Chorisnate→Tryptophan,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,2
+Biosynthesis of amino acids,K00766,trpD,anthranilate phosphoribosyltransferase [EC:2.4.2.18],NA,Chorisnate→Tryptophan,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,2,1,1,1,2,0,1,1,1,1,2
+Biosynthesis of amino acids,K01817,trpF,phosphoribosylanthranilate isomerase [EC:5.3.1.24],NA,Chorisnate→Tryptophan,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,2,1
+Biosynthesis of amino acids,K01609,trpC,indole-3-glycerol phosphate synthase [EC:4.1.1.48],NA,Chorisnate→Tryptophan,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1
+Biosynthesis of amino acids,K01695,trpA,tryptophan synthase alpha chain [EC:4.2.1.20],NA,Chorisnate→Tryptophan,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,0,1,1,1,1,0,1,1,1,1
+Biosynthesis of amino acids,K01696,trpB,tryptophan synthase beta chain [EC:4.2.1.20],NA,Chorisnate→Tryptophan,1,1,1,1,1,1,1,1,1,0,1,1,1,0,1,1,1,1,1,1,1,1,2,1,0,2,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,2,1,2,1
+Biosynthesis of amino acids,K04517,tyrA2,prephenate dehydrogenase [EC:1.3.1.12],NA,Chorisnate→Tyrosine,1,1,1,1,0,1,1,0,1,1,1,0,1,0,1,1,1,1,1,1,1,1,0,0,2,1,1,1,1,1,1,0,1,1,1,1,1,0,1,0,1,1,1,0,1
+Biosynthesis of amino acids,K00615,"E2.2.1.1, tktA, tktB",transketolase [EC:2.2.1.1],NA,Fructose-6P→Histidine,1,1,1,1,1,1,3,1,3,1,3,2,1,0,1,2,1,1,1,2,1,0,2,2,3,1,2,1,2,1,1,1,2,2,3,1,2,2,1,0,1,5,1,1,1
+Biosynthesis of amino acids,K01783,"rpe, RPE",ribulose-phosphate 3-epimerase [EC:5.1.3.1],NA,Fructose-6P→Histidine,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1
+Biosynthesis of amino acids,K01807,rpiA,ribose 5-phosphate isomerase A [EC:5.3.1.6],NA,Fructose-6P→Histidine,1,1,1,1,1,1,1,0,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1
+Biosynthesis of amino acids,K00948,"PRPS, prsA",ribose-phosphate pyrophosphokinase [EC:2.7.6.1],NA,Fructose-6P→Histidine,1,1,1,1,1,3,1,1,1,2,1,3,0,1,1,2,1,2,1,2,2,1,1,1,1,2,1,1,1,1,1,1,2,2,1,1,1,1,1,1,1,1,1,1,4
+Biosynthesis of amino acids,K00765,hisG,ATP phosphoribosyltransferase [EC:2.4.2.17],NA,Fructose-6P→Histidine,1,1,1,1,1,1,1,0,1,1,0,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Biosynthesis of amino acids,K02502,hisZ,ATP phosphoribosyltransferase regulatory subunit,NA,Fructose-6P→Histidine,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,2,1,0,1,1,2,1,1,1,1,2,1,1,1,2,1,1,1,1,1,1,1,1,1,1,0,2,1,1
+Biosynthesis of amino acids,K01814,hisA,phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase [EC:5.3.1.16],NA,Fructose-6P→Histidine,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,0,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,1,2,1,1,1,2
+Biosynthesis of amino acids,K02500,hisF,imidazole glycerol-phosphate synthase subunit HisF [EC:4.3.2.10],NA,Fructose-6P→Histidine,1,1,1,1,1,1,1,1,1,1,0,1,1,0,0,1,1,1,1,1,1,1,1,0,1,1,2,0,1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,2
+Biosynthesis of amino acids,K01693,hisB,imidazoleglycerol-phosphate dehydratase [EC:4.2.1.19],NA,Fructose-6P→Histidine,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Biosynthesis of amino acids,K00817,hisC,histidinol-phosphate aminotransferase [EC:2.6.1.9],NA,Fructose-6P→Histidine,2,2,2,2,1,2,2,2,2,2,3,3,2,1,1,2,1,2,2,2,2,2,2,2,4,2,2,1,2,1,2,1,2,2,2,2,2,2,2,1,4,2,2,2,2
+Biosynthesis of amino acids,K00013,hisD,histidinol dehydrogenase [EC:1.1.1.23],NA,Fructose-6P→Histidine,1,1,1,1,1,1,1,0,2,1,1,1,1,1,0,1,2,1,1,1,1,1,1,1,1,1,1,0,2,0,1,1,1,1,2,1,1,1,1,1,1,1,1,2,1
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ABC Transporters,K05772,"tupA, vupA",tungstate transport system substrate-binding protein,,Tungstate,1,1,1,1,2,1,1,1,0,1,1,1,0,1,0,2,1,1,1,1,1,2,0,1,1,2,1,1,0,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1
+ABC Transporters,K05773,"tupB, vupB",tungstate transport system permease protein,,Tungstate,1,1,1,1,1,1,1,0,0,0,1,1,0,1,0,1,1,1,1,1,0,1,0,1,1,2,2,1,0,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1
+ABC Transporters,K06857,"tupC, vupC",tungstate transport system ATP-binding protein [EC:7.3.2.6],,Tungstate,1,1,0,1,2,1,1,1,0,1,1,1,0,0,0,1,1,1,2,1,2,1,0,1,2,2,0,0,0,1,1,1,1,1,1,0,0,1,1,0,1,1,1,0,1
+ABC Transporters,K15551,tauA,taurine transport system substrate-binding protein,前面已出现,Taurine,2,1,1,1,1,1,1,1,2,1,1,2,1,1,3,1,1,1,1,2,1,1,0,1,1,2,2,1,1,1,1,1,1,2,1,2,0,1,1,1,0,0,0,1,2
+ABC Transporters,K15552,tauC,taurine transport system permease protein,,Taurine,2,1,1,1,1,2,1,3,1,2,1,2,1,2,2,2,1,2,1,4,1,1,1,2,1,2,1,1,2,1,1,2,2,4,2,1,0,1,2,1,0,1,0,3,2
+ABC Transporters,K10831,tauB,taurine transport system ATP-binding protein [EC:7.6.2.7],,Taurine,2,1,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0,1,2,1,1,1,1,1,1,1,1,1,0,1,1,1,0,0,0,1,1
+ABC Transporters,K02020,modA,molybdate transport system substrate-binding protein,NA,Molybdate,1,1,1,1,2,1,5,3,3,2,6,3,2,4,1,5,3,3,2,4,3,2,2,4,3,4,3,2,3,2,2,3,4,2,2,2,4,3,4,1,2,2,2,1,2
+ABC Transporters,K02018,modB,molybdate transport system permease protein,NA,Molybdate,1,1,1,1,1,1,1,1,0,1,0,1,1,1,0,1,1,1,2,1,1,1,1,1,1,1,0,0,0,1,1,1,1,2,1,0,1,1,1,1,1,1,1,1,1
+ABC Transporters,K02017,modC,molybdate transport system ATP-binding protein [EC:7.3.2.5],NA,Molybdate,1,1,1,1,1,1,2,1,1,1,2,1,1,1,0,2,1,2,2,2,3,2,1,2,1,2,0,1,0,1,1,1,1,3,2,0,2,1,3,1,1,2,2,1,2
+ABC Transporters,K11069,potD,spermidine/putrescine transport system substrate-binding protein,,Spermidine / Putrescine,1,1,1,1,1,1,2,1,2,2,1,1,2,1,1,1,0,1,1,2,1,1,2,1,1,1,1,1,1,2,1,2,1,1,1,1,1,1,1,1,0,1,1,1,0
+ABC Transporters,K11070,potC,spermidine/putrescine transport system permease protein,,Spermidine / Putrescine,1,1,1,1,1,2,2,1,2,3,2,0,2,1,1,1,0,1,1,2,1,1,1,1,2,1,1,1,1,2,1,1,1,2,1,1,1,1,1,1,0,1,1,1,0
+ABC Transporters,K11071,potB,spermidine/putrescine transport system permease protein,,Spermidine / Putrescine,1,1,1,1,1,2,2,1,2,2,2,0,2,1,1,1,0,1,1,2,1,1,1,1,1,1,1,1,1,3,2,1,1,1,1,1,1,1,1,1,0,1,1,1,0
+ABC Transporters,K11072,potA,spermidine/putrescine transport system ATP-binding protein [EC:7.6.2.11],,Spermidine / Putrescine,1,1,1,1,1,3,3,1,4,3,2,1,2,1,1,2,1,1,1,2,2,1,3,4,1,4,2,1,1,2,1,2,2,2,1,2,1,1,2,2,2,1,1,1,0
+ABC Transporters,K02012,"afuA, fbpA",iron(III) transport system substrate-binding protein,NA,Iron(Ⅲ）,1,1,1,1,1,3,8,11,8,7,9,5,3,7,3,4,3,4,2,4,2,4,11,6,5,8,13,2,1,7,6,7,4,4,9,5,4,5,6,0,5,4,6,6,4
+ABC Transporters,K02011,"afuB, fbpB",iron(III) transport system permease protein,NA,Iron(Ⅲ）,1,1,1,1,1,3,8,5,6,12,6,2,4,7,3,5,3,3,2,5,2,4,8,6,5,6,12,2,1,7,4,6,3,5,8,3,4,4,7,0,5,3,5,7,5
+ABC Transporters,K02010,"afuC, fbpC",iron(III) transport system ATP-binding protein [EC:7.2.2.7],NA,Iron(Ⅲ）,1,1,1,1,1,3,7,7,5,10,7,3,5,9,4,7,4,4,3,4,3,4,6,8,6,8,13,2,1,5,5,7,4,6,8,5,3,5,12,0,5,4,3,5,5
+ABC Transporters,K05845,opuC,osmoprotectant transport system substrate-binding protein,NA,Osmoprotectant,5,5,5,5,5,2,6,2,5,5,3,1,4,0,2,4,2,1,2,1,1,5,4,2,2,2,1,1,2,3,2,2,1,1,5,4,2,2,4,1,2,1,1,2,2
+ABC Transporters,K05846,opuBD,osmoprotectant transport system permease protein,NA,Osmoprotectant,4,4,4,4,4,2,5,1,4,5,3,1,3,0,2,3,2,1,2,1,1,4,4,2,3,2,1,1,2,3,2,2,1,1,4,3,2,2,3,1,2,1,1,2,2
+ABC Transporters,K05847,opuA,osmoprotectant transport system ATP-binding protein [EC:7.6.2.9],NA,Osmoprotectant,2,2,2,2,2,1,2,0,2,3,1,0,1,0,1,1,1,0,0,1,0,2,2,1,2,1,1,0,1,1,1,1,0,1,1,1,1,1,1,0,1,0,0,0,1
+ABC Transporters,K07323,mlaC,phospholipid transport system substrate-binding protein,,Phospholipid ,2,2,2,2,2,2,2,1,3,2,2,2,1,1,0,2,1,1,1,1,1,2,2,2,1,2,1,1,2,0,1,1,1,1,2,1,2,1,2,1,1,1,1,1,1
+ABC Transporters,K02067,"mlaD, linM",phospholipid/cholesterol/gamma-HCH transport system substrate-binding protein,,Phospholipid ,2,3,2,2,2,2,3,2,3,2,3,2,3,2,1,3,2,3,3,2,2,1,3,5,2,4,2,2,3,2,2,2,3,4,3,3,2,3,4,1,2,3,2,3,1
+ABC Transporters,K02066,"mlaE, linK",phospholipid/cholesterol/gamma-HCH transport system permease protein,,Phospholipid ,2,3,2,2,2,2,4,2,4,3,3,4,3,2,1,4,2,3,3,2,2,3,3,5,2,4,2,2,3,2,2,2,3,4,3,3,2,3,3,1,2,3,2,3,3
+ABC Transporters,K07122,mlaB,phospholipid transport system transporter-binding protein,,Phospholipid ,1,1,1,1,1,1,0,1,2,1,1,1,1,1,0,1,1,1,0,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1
+ABC Transporters,K05813,ugpB,sn-glycerol 3-phosphate transport system substrate-binding protein,,sn-Glycerol 3-phosphate,2,2,2,2,2,2,3,4,2,1,2,1,2,2,1,2,2,2,2,2,2,2,3,2,2,2,3,0,1,1,2,2,2,2,3,1,2,2,2,2,1,2,2,3,1
+ABC Transporters,K05814,ugpA,sn-glycerol 3-phosphate transport system permease protein,,sn-Glycerol 3-phosphate,2,2,2,2,2,2,2,2,1,2,3,1,3,1,1,2,2,2,2,2,2,1,2,2,3,2,2,0,1,1,3,2,2,2,3,1,3,2,3,1,1,2,3,3,1
+ABC Transporters,K05815,ugpE,sn-glycerol 3-phosphate transport system permease protein,,sn-Glycerol 3-phosphate,3,3,4,4,3,2,3,3,1,1,3,1,3,1,1,2,3,2,2,3,2,1,2,3,1,2,1,1,1,1,2,4,2,3,2,2,4,3,3,1,3,2,2,2,2
+ABC Transporters,K05816,ugpC,sn-glycerol 3-phosphate transport system ATP-binding protein [EC:7.6.2.10],,sn-Glycerol 3-phosphate,2,2,2,2,2,1,3,3,1,3,3,3,3,1,1,5,2,2,2,2,3,1,2,3,3,3,3,0,1,0,2,3,2,3,3,1,2,2,2,1,2,4,2,2,1
+ABC Transporters,K02040,pstS,phosphate transport system substrate-binding protein,NA,Phosphate,0,1,1,1,1,1,1,6,0,0,13,3,1,0,1,5,0,1,0,1,1,1,4,7,1,1,1,0,1,0,1,1,2,1,0,2,0,1,1,1,0,1,1,1,0
+ABC Transporters,K02037,pstC,phosphate transport system permease protein,NA,Phosphate,1,1,1,1,1,1,1,1,1,0,0,1,1,0,1,1,0,1,0,1,1,1,1,1,2,1,1,0,1,0,1,1,1,1,0,1,1,1,1,1,0,1,1,1,0
+ABC Transporters,K02038,pstA,phosphate transport system permease protein,NA,Phosphate,1,1,1,1,1,1,1,1,1,0,0,1,1,0,1,1,0,1,0,1,1,1,2,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,1,0,1,1,1,0
+ABC Transporters,K02036,pstB,phosphate transport system ATP-binding protein [EC:7.3.2.1],NA,Phosphate,1,1,1,1,1,1,1,1,0,0,0,1,1,0,1,1,0,1,1,1,1,1,1,1,1,1,1,0,1,0,1,1,2,1,1,1,1,1,1,1,0,1,1,2,0
+ABC Transporters,K10001,"gltI, aatJ",glutamate/aspartate transport system substrate-binding protein,,Glutamate / Aspartate,5,5,4,4,4,3,8,1,5,4,5,2,3,1,1,7,1,4,3,3,3,5,5,3,1,6,1,3,4,3,3,3,4,2,3,3,5,3,3,0,1,3,4,2,3
+ABC Transporters,K10002,"gltK, aatM",glutamate/aspartate transport system permease protein,,Glutamate / Aspartate,1,1,1,2,1,1,3,1,1,2,1,1,1,0,0,1,1,1,1,1,1,0,1,1,0,1,1,1,1,0,1,2,0,1,2,2,1,1,1,0,1,1,1,2,0
+ABC Transporters,K10003,"gltJ, aatQ",glutamate/aspartate transport system permease protein,,Glutamate / Aspartate,1,1,1,2,1,1,1,1,1,1,0,1,1,0,0,1,1,2,1,1,1,0,1,1,0,1,1,1,1,1,1,1,0,1,1,1,1,1,0,0,0,1,1,1,0
+ABC Transporters,K10004,"gltL, aatP",glutamate/aspartate transport system ATP-binding protein [EC:7.4.2.1],,Glutamate / Aspartate,1,1,1,2,1,2,2,2,1,0,1,2,1,0,0,2,1,1,1,1,2,1,1,2,1,3,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,3,1,1
+ABC Transporters,K01999,livK,branched-chain amino acid transport system substrate-binding protein,NA,Branched-chain amino acid,16,15,15,17,14,13,18,17,17,16,19,21,9,14,7,19,10,14,18,19,20,14,15,22,18,27,26,13,22,6,12,14,15,22,24,11,15,13,20,9,10,16,16,13,13
+ABC Transporters,K01997,livH,branched-chain amino acid transport system permease protein,NA,Branched-chain amino acid,12,12,10,12,10,10,12,14,10,13,11,15,7,7,7,13,9,10,10,15,14,12,9,16,17,21,21,10,15,6,8,10,9,17,18,6,11,10,16,8,8,12,11,9,10
+ABC Transporters,K01998,livM,branched-chain amino acid transport system permease protein,NA,Branched-chain amino acid,13,12,11,12,12,10,11,16,10,11,13,20,6,8,7,13,11,11,10,15,17,15,15,17,15,21,21,10,14,7,9,11,9,18,20,7,10,10,15,9,9,13,15,8,8
+ABC Transporters,K01995,livG,branched-chain amino acid transport system ATP-binding protein,NA,Branched-chain amino acid,12,11,11,12,10,10,12,15,9,8,12,18,8,11,7,13,11,10,11,12,13,12,18,16,18,20,16,11,13,8,9,14,10,16,18,7,11,11,16,7,10,14,13,9,8
+ABC Transporters,K01996,livF,branched-chain amino acid transport system ATP-binding protein,NA,Branched-chain amino acid,13,12,12,14,12,11,13,11,7,9,9,13,6,6,6,14,10,10,10,13,16,12,17,14,13,21,14,12,12,8,8,12,11,16,19,8,10,10,12,8,9,11,10,8,8
+ABC Transporters,K11959,urtA,urea transport system substrate-binding protein,,Urea,1,1,1,1,0,0,1,1,1,2,1,1,2,1,1,2,0,1,1,1,1,0,1,1,0,1,1,1,1,1,1,1,0,1,1,1,0,0,1,2,1,0,0,0,0
+ABC Transporters,K11960,urtB,urea transport system permease protein,,Urea,1,1,1,1,0,0,1,1,1,2,1,1,3,1,1,1,0,1,1,1,1,1,1,1,0,1,1,1,0,1,2,1,0,0,1,1,0,0,1,1,1,0,0,0,0
+ABC Transporters,K11961,urtC,urea transport system permease protein,,Urea,1,1,1,1,0,0,1,1,0,1,1,1,3,1,1,1,0,1,1,1,1,1,1,1,0,1,1,1,0,1,1,1,0,0,1,1,0,0,1,1,2,0,0,0,0
+ABC Transporters,K11963,urtE,urea transport system ATP-binding protein,,Urea,1,1,1,0,0,0,1,1,1,1,1,1,3,1,1,1,0,1,1,1,1,1,1,1,0,1,1,1,0,1,1,1,0,0,1,1,0,0,1,1,1,1,1,0,0
+ABC Transporters,K12368,dppA,dipeptide transport system substrate-binding protein,,Dipeptide / Heme /δ-Aminolevulinic acid,1,1,1,1,1,1,1,1,1,0,0,1,1,1,0,1,1,1,1,1,0,1,1,0,0,1,2,1,1,0,1,1,1,1,1,1,1,1,1,0,0,1,1,2,1
+ABC Transporters,K12369,dppB,dipeptide transport system permease protein,,Dipeptide / Heme /δ-Aminolevulinic acid,1,1,1,1,1,1,1,1,1,0,1,1,2,1,1,1,1,1,1,1,0,1,1,0,1,1,2,1,1,0,1,0,1,1,1,1,1,1,1,0,1,1,1,0,1
+ABC Transporters,K12370,dppC,dipeptide transport system permease protein,,Dipeptide / Heme /δ-Aminolevulinic acid,1,1,1,1,1,1,1,1,1,0,2,1,1,1,1,2,1,1,1,1,1,1,1,0,2,1,4,1,1,1,1,1,1,1,1,1,1,1,2,0,1,1,1,1,1
+ABC Transporters,K12371,dppD,dipeptide transport system ATP-binding protein,,Dipeptide / Heme /δ-Aminolevulinic acid,1,0,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1
+ABC Transporters,K12372,dppF,dipeptide transport system ATP-binding protein,,Dipeptide / Heme /δ-Aminolevulinic acid,2,2,2,2,2,2,1,2,2,3,2,2,1,1,1,1,1,0,1,2,2,1,2,1,2,1,3,1,2,2,0,2,0,2,2,2,2,2,2,1,1,1,1,2,2
+ABC Transporters,K13889,gsiB,glutathione transport system substrate-binding protein,,Glutathione,1,1,1,1,0,1,2,1,2,2,3,2,2,2,1,2,2,1,2,2,2,2,2,3,2,3,3,1,1,1,1,2,2,0,2,2,2,2,2,1,2,1,3,1,0
+ABC Transporters,K13890,gsiC,glutathione transport system permease protein,,Glutathione,1,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,2,1,1,1,2,1,1,1,0,1,1,1,0,1,1,1,1,1,0,1,1,1,1,0
+ABC Transporters,K13891,gsiD,glutathione transport system permease protein,,Glutathione,1,1,1,1,0,0,1,1,1,1,0,1,1,0,0,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,0,1,1,1,1,1,0,1,2,1,0,1
+ABC Transporters,K13892,gsiA,glutathione transport system ATP-binding protein,,Glutathione,1,2,1,1,1,0,1,1,1,1,1,1,1,1,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,0,1,1,1,1,1,1,2,1,1,1,0
+ABC Transporters,K09690,"wzm, rfbA",homopolymeric O-antigen transport system permease protein,,Lipopolysaccharide O-antigen,1,1,1,1,1,2,3,1,1,0,3,1,1,0,0,3,2,0,1,2,1,1,1,1,1,2,1,0,1,1,1,3,2,1,2,2,2,1,1,0,2,1,1,1,1
+ABC Transporters,K09691,"wzt, rfbB",homopolymeric O-antigen transport system ATP-binding protein [EC:7.5.2.14],,Lipopolysaccharide O-antigen,0,1,0,1,0,2,3,1,2,0,3,1,1,0,1,3,3,0,1,2,1,2,1,1,1,2,2,0,1,1,1,1,1,1,2,2,1,1,1,1,2,2,1,1,1
+ABC Transporters,K09694,nodJ,lipooligosaccharide transport system permease protein,,Lipo-oligosaccharide,1,1,1,1,1,1,2,0,1,1,2,1,1,1,1,1,0,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,0,1,1
+ABC Transporters,K09695,nodI,lipooligosaccharide transport system ATP-binding protein,,Lipo-oligosaccharide,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,0,1,1,1,1,1,1,1,1,1,1,1,2,1,1,2,1,1,1,1,1,1,1,1,0,1,0,1,1
+ABC Transporters,K09808,lolC_E_F,lipoprotein-releasing system permease protein,,Lipoprotein,1,1,1,1,1,1,1,1,1,0,1,1,0,0,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1
+ABC Transporters,K09810,lolD,lipoprotein-releasing system ATP-binding protein [EC:7.6.2.-],,Lipoprotein,1,1,1,1,1,1,1,1,1,0,1,2,0,0,1,1,2,1,1,2,2,1,1,1,2,2,1,1,1,0,1,1,2,3,1,1,1,1,1,1,1,1,1,1,1
+ABC Transporters,K02193,ccmA,heme exporter protein A [EC:7.6.2.5],,Heme,1,1,1,1,1,1,0,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,2,1,1,1,1
+ABC Transporters,K02194,ccmB,heme exporter protein B,,Heme,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+ABC Transporters,K02195,ccmC,heme exporter protein C,,Heme,1,1,1,1,1,1,1,1,1,0,2,1,1,1,1,1,0,1,1,1,1,2,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+ABC Transporters,K02196,ccmD,heme exporter protein D,,Heme,1,1,1,1,1,1,0,0,1,0,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,0,1,1
+ABC Transporters,K07091,lptF,lipopolysaccharide export system permease protein,,Lipopolysaccharide,1,1,1,1,1,1,1,1,1,2,1,2,0,2,0,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1
+ABC Transporters,K11720,lptG,lipopolysaccharide export system permease protein,,Lipopolysaccharide,1,1,1,1,1,1,1,2,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1,1,1
+ABC Transporters,K06861,lptB,lipopolysaccharide export system ATP-binding protein [EC:7.5.2.5],,Lipopolysaccharide,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,1,0,1,0,1,1

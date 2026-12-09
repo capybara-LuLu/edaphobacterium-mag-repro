@@ -1,0 +1,53 @@
+TREE_COLORS
+SEPARATOR TAB
+LEGEND_TITLE	Genus
+LEGEND_SHAPES	1	1	1	1	1	1	1	1	1	1	1
+LEGEND_COLORS	#eaeaea	#fbe0e0	#b6b3d6	#d6eadf	#e9687a	#58508d	#Ffe699	#7bc0cd	#3c9bc9	#bc5090	#519999
+LEGEND_LABELS	g__Actimicrobium	g__VBCG01	g__PALSA-1003	g__Casimicrobium	g__CAIWHR01	g__UBA931	g__JACPUX01	g__JANMDS01	g__JANWWI01	g__JBDKJU01	g__PALSA-1005
+DATA
+GCA_004294_1	branch	#d6eadf	normal
+GCA_005881_2	branch	#fbe0e0	normal
+GCA_036505_37	branch	#fbe0e0	normal
+GCA_005882_3	branch	#b6b3d6	normal
+GCA_035262_22	branch	#b6b3d6	normal
+GCA_016861_10	branch	#fbe0e0	normal
+GCA_035536_29	branch	#fbe0e0	normal
+GCA_035252_21	branch	#fbe0e0	normal
+GCA_018241_11	branch	#fbe0e0	normal
+GCA_036379_33	branch	#fbe0e0	normal
+GCA_036393_34	branch	#fbe0e0	normal
+GCA_016702_6	branch	#fbe0e0	normal
+GCA_035541_30	branch	#e9687a	normal
+GCA_035635_31	branch	#e9687a	normal
+GCA_036559_39	branch	#fbe0e0	normal
+GCA_963205_42	branch	#fbe0e0	normal
+GCA_015075_5	branch	#fbe0e0	normal
+GCA_009778_4	branch	#58508d	normal
+GCA_031283_17	branch	#58508d	normal
+GCA_031260_14	branch	#58508d	normal
+GCA_031277_15	branch	#58508d	normal
+GCA_031277_16	branch	#58508d	normal
+GCA_035499_25	branch	#b6b3d6	normal
+GCA_035501_27	branch	#b6b3d6	normal
+GCA_035515_28	branch	#b6b3d6	normal
+GCA_036395_35	branch	#b6b3d6	normal
+SRR3246602_44	branch	#eaeaea	normal
+SRR3246602_45	branch	#b6b3d6	normal
+GCA_036491_36	branch	#b6b3d6	normal
+GCA_036270_32	branch	#b6b3d6	normal
+GCA_016720_9	branch	#e9687a	normal
+GCA_016716_8	branch	#fbe0e0	normal
+GCA_035278_23	branch	#fbe0e0	normal
+GCA_947477_41	branch	#e9687a	normal
+GCA_016710_7	branch	#519999	normal
+GCA_031430_19	branch	#7bc0cd	normal
+GCA_036506_38	branch	#b6b3d6	normal
+GCF_039536_46	branch	#b6b3d6	normal
+GCA_937944_40	branch	#3c9bc9	normal
+GCA_027492_12	branch	#d6eadf	normal
+GCA_031410_18	branch	#fbe0e0	normal
+GCA_035501_26	branch	#b6b3d6	normal
+GCA_033578_20	branch	#3c9bc9	normal
+GCF_009746_43	branch	#d6eadf	normal
+GCA_029571_13	branch	#d6eadf	normal
+GCA_035398_24	branch	#d6eadf	normal

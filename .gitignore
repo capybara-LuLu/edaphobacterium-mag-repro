@@ -1,0 +1,29 @@
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Original vector/design source files (NEVER upload original artwork)
+*.[aA][iI]
+*.[aA][iI][tT]
+*.[eE][pP][sS]
+*.[pP][sS][dD]
+*.[cC][dD][rR]
+
+# Python & R runtime caches
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local runtime outputs, downloads, and staged genomes
+/results/
+/downloads/
+/data/
+
+# Copyrighted publisher PDF & private working records (keep local only)
+发表论文.pdf
+原始笔记/
+**/Response.docx

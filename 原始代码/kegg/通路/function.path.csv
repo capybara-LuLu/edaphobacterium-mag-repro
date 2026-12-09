@@ -1,0 +1,400 @@
+pathway,KO,亚基,名称,备注,reaction
+Glycolysis / Gluconeogenesis,K01835,pgm,phosphoglucomutase [EC:5.4.2.2],,α-D-Glucose-1P→α-D-Glucose-6P
+Glycolysis / Gluconeogenesis,K01810,"GPI, pgi",glucose-6-phosphate isomerase [EC:5.3.1.9],,α-D-Glucose-6P→D-Fructose-6P
+Glycolysis / Gluconeogenesis,K00850,"pfkA, PFK",6-phosphofructokinase 1 [EC:2.7.1.11],,"D-Fructose-6P→D-Fructose-1,6P2"
+Glycolysis / Gluconeogenesis,K02446,glpX,"fructose-1,6-bisphosphatase II [EC:3.1.3.11]",,"D-Fructose-1,6P2→D-Fructose-6P"
+Glycolysis / Gluconeogenesis,K01623,ALDO,"fructose-bisphosphate aldolase, class I [EC:4.1.2.13]",,"D-Fructose-1,6P2↔Glycerone-P+Glyceraldehyde-3P"
+Glycolysis / Gluconeogenesis,K01624,"FBA, fbaA","fructose-bisphosphate aldolase, class II [EC:4.1.2.13]",,"D-Fructose-1,6P2↔Glycerone-P+Glyceraldehyde-3P"
+Glycolysis / Gluconeogenesis,K11645,fbaB,"fructose-bisphosphate aldolase, class I [EC:4.1.2.13]",,"D-Fructose-1,6P2↔Glycerone-P+Glyceraldehyde-3P"
+Glycolysis / Gluconeogenesis,K01803,"TPI, tpiA",triosephosphate isomerase (TIM) [EC:5.3.1.1],,Glycerone-P↔Glyceraldehyde-3P
+Glycolysis / Gluconeogenesis,K00134,"GAPDH, gapA",glyceraldehyde 3-phosphate dehydrogenase (phosphorylating) [EC:1.2.1.12],,"Glyceraldehyde-3P↔Glycerate-1,3P2"
+Glycolysis / Gluconeogenesis,K00927,PGK,phosphoglycerate kinase [EC:2.7.2.3],,"Glycerate-1,3P2↔Glycerate-3P"
+Glycolysis / Gluconeogenesis,K00131,gapN,glyceraldehyde-3-phosphate dehydrogenase (NADP+) [EC:1.2.1.9],,Glyceraldehyde-3P↔Glycerate-3P
+Glycolysis / Gluconeogenesis,K01834,"PGAM, gpmA","2,3-bisphosphoglycerate-dependent phosphoglycerate mutase [EC:5.4.2.11]",,Glycerate-3P↔Glycerate-2P
+Glycolysis / Gluconeogenesis,K15633,gpmI,"2,3-bisphosphoglycerate-independent phosphoglycerate mutase [EC:5.4.2.12]",,Glycerate-3P↔Glycerate-2P
+Glycolysis / Gluconeogenesis,K01689,"ENO1_2_3, eno",enolase 1/2/3 [EC:4.2.1.11],,"Glycerate-2P↔	
+Phosphoenolpyruvate"
+Glycolysis / Gluconeogenesis,K00873,"PK, pyk",pyruvate kinase [EC:2.7.1.40],,Phosphoenolpyruvate→Pyruvate
+Glycolysis / Gluconeogenesis,K01610,pckA,phosphoenolpyruvate carboxykinase (ATP) [EC:4.1.1.49],,Oxaloacetate→Phosphoenolpyruvate
+Pyruvate Metabilism,K00161,"PDHA, pdhA",pyruvate dehydrogenase E1 component subunit alpha [EC:1.2.4.1],,Pyruvate→Acetyl-CoA
+Pyruvate Metabilism,K00162,"PDHB, pdhB",pyruvate dehydrogenase E1 component subunit beta [EC:1.2.4.1],,Pyruvate→Acetyl-CoA
+Pyruvate Metabilism,K00627,"DLAT, aceF, pdhC",pyruvate dehydrogenase E2 component (dihydrolipoyllysine-residue acetyltransferase) [EC:2.3.1.12],,Pyruvate→Acetyl-CoA
+Pyruvate Metabilism,K00382,"DLD, lpd, pdhD",dihydrolipoyl dehydrogenase [EC:1.8.1.4],,Pyruvate→Acetyl-CoA
+Pyruvate Metabilism,K00873,"PK, pyk",pyruvate kinase [EC:2.7.1.40],,Phosphoenolpyruvate→Pyruvate
+Pyruvate Metabilism,K01610,pckA,phosphoenolpyruvate carboxykinase (ATP) [EC:4.1.1.49],,Phosphoenolpyruvate↔Oxaloacetate
+Pyruvate Metabilism,K01595,ppc,phosphoenolpyruvate carboxylase [EC:4.1.1.31],,Phosphoenolpyruvate→Oxaloacetate
+Pyruvate Metabilism,K01958,"PC, pyc",pyruvate carboxylase [EC:6.4.1.1],,Pyruvate→Oxaloacetate
+Pyruvate Metabilism,K00161,"PDHA, pdhA",pyruvate dehydrogenase E1 component subunit alpha [EC:1.2.4.1],,Pyruvate+ThPP→2-Hydroxyethyl-ThPP
+Pyruvate Metabilism,K00162,"PDHB, pdhB",pyruvate dehydrogenase E1 component subunit beta [EC:1.2.4.1],,Pyruvate+ThPP→2-Hydroxyethyl-ThPP
+Pyruvate Metabilism,K00161,"PDHA, pdhA",pyruvate dehydrogenase E1 component subunit alpha [EC:1.2.4.1],,2-Hydroxyethyl-ThPP+Lipoamide-E→ThPP+S-Acetyldihydrolipoamide-E
+Pyruvate Metabilism,K00162,"PDHB, pdhB",pyruvate dehydrogenase E1 component subunit beta [EC:1.2.4.1],,2-Hydroxyethyl-ThPP+Lipoamide-E→ThPP+S-Acetyldihydrolipoamide-E
+Pyruvate Metabilism,K00382,"DLD, lpd, pdhD",dihydrolipoyl dehydrogenase [EC:1.8.1.4],,Lipoamide-E↔Dihydrolipoamide-E
+Pyruvate Metabilism,K00627,"DLAT, aceF, pdhC",pyruvate dehydrogenase E2 component (dihydrolipoyllysine-residue acetyltransferase) [EC:2.3.1.12],,S-Acetyl-dihydrolipoamide-E↔Dihydrolipoamide+Acetyl-CoA
+Pyruvate Metabilism,K00625,pta,phosphate acetyltransferase [EC:2.3.1.8],,Acetyl-CoA↔Acetyl-P
+Pyruvate Metabilism,K15024,K15024,putative phosphotransacetylase [EC:2.3.1.8],,Acetyl-CoA↔Acetyl-P
+Pyruvate Metabilism,K00925,ackA,acetate kinase [EC:2.7.2.1],,Acetyl-P↔Acetate
+Pyruvate Metabilism,K01895,"ACSS1_2, acs",acetyl-CoA synthetase [EC:6.2.1.1],,Acetyl-CoA↔Acetyladenylate
+Pyruvate Metabilism,K01895,"ACSS1_2, acs",acetyl-CoA synthetase [EC:6.2.1.1],,Acetyladenylate↔Acetate
+Pyruvate Metabilism,K00128,ALDH,aldehyde dehydrogenase (NAD+) [EC:1.2.1.3],,Acetate↔Acetaldehyde
+Pyruvate Metabilism,K00138,aldB,aldehyde dehydrogenase [EC:1.2.1.-],,Acetate↔Acetaldehyde
+Pyruvate Metabilism,K13954,yiaY,alcohol dehydrogenase [EC:1.1.1.1],,Acetaldehyde↔Ethanol
+Citrate Cycle (TCA) Cycle,K01647,"CS, gltA",citrate synthase [EC:2.3.3.1],,Acetyl-CoA+Oxaloacetate↔ Citrate
+Citrate Cycle (TCA) Cycle,K01681,ACO,aconitate hydratase [EC:4.2.1.3],,Citrate↔Isocitrate
+Citrate Cycle (TCA) Cycle,K00031,"IDH1, IDH2, icd",isocitrate dehydrogenase [EC:1.1.1.42],,Isocitrate↔2-Oxoglutarate
+Citrate Cycle (TCA) Cycle,K00164,"OGDH, sucA",2-oxoglutarate dehydrogenase E1 component [EC:1.2.4.2],,2-Oxoglutarate→Succinyl-CoA
+Citrate Cycle (TCA) Cycle,K00658,"DLST, sucB",2-oxoglutarate dehydrogenase E2 component (dihydrolipoamide succinyltransferase) [EC:2.3.1.61],,2-Oxoglutarate→Succinyl-CoA
+Citrate Cycle (TCA) Cycle,K00382,"DLD, lpd, pdhD",dihydrolipoyl dehydrogenase [EC:1.8.1.4],,2-Oxoglutarate→Succinyl-CoA
+Citrate Cycle (TCA) Cycle,K01902,sucD,succinyl-CoA synthetase alpha subunit [EC:6.2.1.5],,Succinyl-CoA↔Succinate
+Citrate Cycle (TCA) Cycle,K01903,sucC,succinyl-CoA synthetase beta subunit [EC:6.2.1.5],,Succinyl-CoA↔Succinate
+Citrate Cycle (TCA) Cycle,K18118,"aarC, cat1",succinyl-CoA:acetate CoA-transferase [EC:2.8.3.18],,Succinyl-CoA↔Succinate
+Citrate Cycle (TCA) Cycle,K00239,"sdhA, frdA",succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1],,Succinate↔Fumarate
+Citrate Cycle (TCA) Cycle,K00240,"sdhB, frdB",succinate dehydrogenase iron-sulfur subunit [EC:1.3.5.1],,Succinate↔Fumarate
+Citrate Cycle (TCA) Cycle,K00241,"sdhC, frdC",succinate dehydrogenase cytochrome b subunit,,Succinate↔Fumarate
+Citrate Cycle (TCA) Cycle,K01679,"E4.2.1.2B, fumC, FH","fumarate hydratase, class II [EC:4.2.1.2]",,Fumarate↔Malate
+Citrate Cycle (TCA) Cycle,K00024,mdh,malate dehydrogenase [EC:1.1.1.37],,Malate↔Oxaloacetate
+Citrate Cycle (TCA) Cycle,K00116,mqo,malate dehydrogenase (quinone) [EC:1.1.5.4],,Malate→Oxaloacetate
+Pentose Phosphate Pathway,K00615,"E2.2.1.1, tktA, tktB",transketolase [EC:2.2.1.1],,D-Fructose-6P+D-Glyceraldehyde-3P↔D-Xylulose-5P+D-Erythrose-4P
+Pentose Phosphate Pathway,K00616,"TALDO1, talB, talA",transaldolase [EC:2.2.1.2],,D-Erythrose-4P+D-Fructose-6P↔D-Glyceraldehyde-3P+D-Sedoheptulose-7P
+Pentose Phosphate Pathway,K00615,"E2.2.1.1, tktA, tktB",transketolase [EC:2.2.1.1],,D-Glyceraldehyde-3P+D-Sedoheptulose-7P↔D-Xylulose-5P+D-Ribose-5P
+Pentose Phosphate Pathway,K01783,"rpe, tktRPE",ribulose-phosphate 3-epimerase [EC:5.1.3.1],,D-Xylulose-5P↔D-Ribulose-5P
+Pentose Phosphate Pathway,K01807,rpiA,ribose 5-phosphate isomerase A [EC:5.3.1.6],,D-Ribulose-5P↔D-Ribose-5P
+Pentose Phosphate Pathway,K01808,rpiB,ribose 5-phosphate isomerase B [EC:5.3.1.6],,D-Ribulose-5P↔D-Ribose-5P
+Pentose Phosphate Pathway,K00948,"PRPS, prsA",ribose-phosphate pyrophosphokinase [EC:2.7.6.1],,D-Ribose-5P↔PRPP
+Pentose Phosphate Pathway,K00852,"rbsK, RBKS",ribokinase [EC:2.7.1.15],,D-Ribose-5P↔D-Ribose
+Pentose Phosphate Pathway,K01839,deoB,phosphopentomutase [EC:5.4.2.7],,D-Ribose-5P↔Ribose-1P
+Pentose Phosphate Pathway,K01835,pgm,phosphoglucomutase [EC:5.4.2.2],,D-Ribose-5P↔Ribose-1P
+Starch and Sucrose Metabolism,K01177,E3.2.1.2,beta-amylase [EC:3.2.1.2],,"Starch,Glycogen→Dextrin+Maltose"
+Starch and Sucrose Metabolism,K01193,"INV, sacA",beta-fructofuranosidase [EC:3.2.1.26],,Sucrose→D-fructose+D-Glucose
+Starch and Sucrose Metabolism,K01187,malZ,alpha-glucosidase [EC:3.2.1.20],,Sucrose→D-fructose+D-Glucose / Maltose→D-Glucose
+Starch and Sucrose Metabolism,K00847,"E2.7.1.4, scrK",fructokinase [EC:2.7.1.4],,Dfructose→D-Fructose-6P
+Starch and Sucrose Metabolism,K00845,glk,glucokinase [EC:2.7.1.2],,D-Glucose→D-Glucose-6P
+Meta-cleavage of Catechol,K00446,"dmpB, xylE","catechol 2,3-dioxygenase [EC:1.13.11.2]",,"Catechol→ 
+2-Hydroxymuconate semialdehyde"
+Meta-cleavage of Catechol,K07104,catE,"catechol 2,3-dioxygenase [EC:1.13.11.2]",,"Catechol→ 
+2-Hydroxymuconate semialdehyde"
+Meta-cleavage of Catechol,K10216,"dmpD, xylF",2-hydroxymuconate-semialdehyde hydrolase [EC:3.7.1.9],,"2-Hydroxymuconate semialdehyde→Formate+cis-2-Hydroxypenta-2,4-dienoate"
+Meta-cleavage of Catechol,K10217,"dmpC, xylG, praB",aminomuconate-semialdehyde/2-hydroxymuconate-6-semialdehyde dehydrogenase [EC:1.2.1.32 1.2.1.85],,2-Hydroxymuconate semialdehyde→2-Hydroxymuconate
+Meta-cleavage of Catechol,K01821,"praC, xylH",4-oxalocrotonate tautomerase [EC:5.3.2.6],,2-Hydroxymuconate→gamma-Oxalocrotonate
+Meta-cleavage of Catechol,K01617,"dmpH, xylI, nahK",2-oxo-3-hexenedioate decarboxylase [EC:4.1.1.77],,"gamma-Oxalocrotonate→2-Hydroxy-2,4-pentadienoate"
+Meta-cleavage of Catechol,K02554,mhpD,2-keto-4-pentenoate hydratase [EC:4.2.1.80],,"2-Hydroxy-2,4-pentadienoate→4-Hydroxy-2-Oxopentanoate"
+Meta-cleavage of Catechol,K01666,mhpE,4-hydroxy 2-oxovalerate aldolase [EC:4.1.3.39],,4-Hydroxy-2-Oxopentanoate→Pyruvate+Acetaldehyde
+Meta-cleavage of Catechol,K04073,mhpF,acetaldehyde dehydrogenase [EC:1.2.1.10],,Acetaldehyde→Acetyle-CoA
+Oxidative Phosrhorylation,K00239,"sdhA, frdA",succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1],,Succinate dehydrigenase / Fumarate reductase
+Oxidative Phosrhorylation,K00240,"sdhB, frdB",succinate dehydrogenase iron-sulfur subunit [EC:1.3.5.1],,Succinate dehydrigenase / Fumarate reductase
+Oxidative Phosrhorylation,K00241,"sdhC, frdC",succinate dehydrogenase cytochrome b subunit,,Succinate dehydrigenase / Fumarate reductase
+Oxidative Phosrhorylation,K03886,qcrA,"quinol---cytochrome c reductase iron-sulfur subunit, bacillus type [EC:7.1.1.8]",,Cytochrome c reductase
+Oxidative Phosrhorylation,K03887,qcrB,"quinol---cytochrome c reductase cytochrome b subunit, bacillus type [EC:7.1.1.8]",,Cytochrome c reductase
+Oxidative Phosrhorylation,K03888,qcrC,"quinol---cytochrome c reductase cytochrome c subunit, bacillus type [EC:7.1.1.8]",,Cytochrome c reductase
+Oxidative Phosrhorylation,K02257,"COX10, ctaB, cyoE",heme o synthase [EC:2.5.1.141],,Cytochrome c oxidase
+Oxidative Phosrhorylation,K02259,"COX15, ctaA",heme a synthase [EC:1.17.99.9],,Cytochrome c oxidase
+Oxidative Phosrhorylation,K02274,"coxA, ctaD",cytochrome c oxidase subunit I [EC:7.1.1.9],,Cytochrome c oxidase
+Oxidative Phosrhorylation,K02275,"coxB, ctaC",cytochrome c oxidase subunit II [EC:7.1.1.9],,Cytochrome c oxidase
+Oxidative Phosrhorylation,K02276,"coxC, ctaE",cytochrome c oxidase subunit III [EC:7.1.1.9],,Cytochrome c oxidase
+Oxidative Phosrhorylation,K02277,"coxD, ctaF",cytochrome c oxidase subunit IV [EC:7.1.1.9],,Cytochrome c oxidase
+Oxidative Phosrhorylation,K00425,cydA,cytochrome bd ubiquinol oxidase subunit I [EC:7.1.1.7],,Cytochrome c oxidase
+Oxidative Phosrhorylation,K00426,cydB,cytochrome bd ubiquinol oxidase subunit II [EC:7.1.1.7],,Cytochrome c oxidase
+Oxidative Phosrhorylation,K02111,"ATPF1A, atpA",F-type H+/Na+-transporting ATPase subunit alpha [EC:7.1.2.2 7.2.2.1],,F-type ATPase
+Oxidative Phosrhorylation,K02112,"ATPF1B, atpD",F-type H+/Na+-transporting ATPase subunit beta [EC:7.1.2.2 7.2.2.1],,F-type ATPase
+Oxidative Phosrhorylation,K02113,"ATPF1D, atpH",F-type H+-transporting ATPase subunit delta,,F-type ATPase
+Oxidative Phosrhorylation,K02114,"ATPF1E, atpC",F-type H+-transporting ATPase subunit epsilon,,F-type ATPase
+Oxidative Phosrhorylation,K02115,"ATPF1G, atpG",F-type H+-transporting ATPase subunit gamma,,F-type ATPase
+Oxidative Phosrhorylation,K02108,"ATPF0A, atpB",F-type H+-transporting ATPase subunit a,,F-type ATPase
+Oxidative Phosrhorylation,K02109,"ATPF0B, atpF",F-type H+-transporting ATPase subunit b,,F-type ATPase
+Oxidative Phosrhorylation,K02110,"ATPF0C, atpE",F-type H+-transporting ATPase subunit c,,F-type ATPase
+Fatty Acid Biosynthesis,K01962,accA,acetyl-CoA carboxylase carboxyl transferase subunit alpha [EC:6.4.1.2 2.1.3.15],,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K02160,accB,acetyl-CoA carboxylase biotin carboxyl carrier protein,,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K01961,accC,"acetyl-CoA carboxylase, biotin carboxylase subunit [EC:6.4.1.2 6.3.4.14]",,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K01963,accD,acetyl-CoA carboxylase carboxyl transferase subunit beta [EC:6.4.1.2 2.1.3.15],,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K00645,"fabD, MCAT, MCT1",[acyl-carrier-protein] S-malonyltransferase [EC:2.3.1.39],,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K00648,fabH,3-oxoacyl-[acyl-carrier-protein] synthase III [EC:2.3.1.180],,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K09458,"fabF, OXSM, CEM1",3-oxoacyl-[acyl-carrier-protein] synthase II [EC:2.3.1.179],,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K00059,"fabG, OAR1",3-oxoacyl-[acyl-carrier protein] reductase [EC:1.1.1.100],,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K02372,fabZ,3-hydroxyacyl-[acyl-carrier-protein] dehydratase [EC:4.2.1.59],,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K00208,fabI,enoyl-[acyl-carrier protein] reductase I [EC:1.3.1.9 1.3.1.10],,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K02371,fabK,enoyl-[acyl-carrier protein] reductase II [EC:1.3.1.9],,"Type Ⅱ FAS - Bacteria, Plants"
+Fatty Acid Biosynthesis,K01897,"ACSL, fadD",long-chain acyl-CoA synthetase [EC:6.2.1.3],,"Type Ⅱ FAS - Bacteria, Plants"
+Nucleotide metabolism,K00088,"IMPDH, guaB",IMP dehydrogenase [EC:1.1.1.205],,Purine metabolism
+Nucleotide metabolism,K01951,"guaA, GMPS",GMP synthase (glutamine-hydrolysing) [EC:6.3.5.2],,Purine metabolism
+Nucleotide metabolism,K00942,"gmk, GUK1",guanylate kinase [EC:2.7.4.8],,Purine metabolism
+Nucleotide metabolism,K00940,"ndk, NME",nucleoside-diphosphate kinase [EC:2.7.4.6],,Purine metabolism
+Nucleotide metabolism,K00525,"E1.17.4.1A, nrdA, nrdE",ribonucleoside-diphosphate reductase alpha chain [EC:1.17.4.1],,Purine metabolism
+Nucleotide metabolism,K00526,"E1.17.4.1B, nrdB, nrdF",ribonucleoside-diphosphate reductase beta chain [EC:1.17.4.1],,Purine metabolism
+Nucleotide metabolism,K01081,E3.1.3.5,5'-nucleotidase [EC:3.1.3.5],,Purine metabolism
+Nucleotide metabolism,K11751,ushA,5'-nucleotidase / UDP-sugar diphosphatase [EC:3.1.3.5 3.6.1.45],,Purine metabolism
+Nucleotide metabolism,K03784,deoD,purine-nucleoside phosphorylase [EC:2.4.2.1],,Purine metabolism
+Nucleotide metabolism,K05810,"LACC1, yfiH",purine-nucleoside/S-methyl-5'-thioadenosine phosphorylase / adenosine deaminase [EC:2.4.2.1 2.4.2.28 3.5.4.4],,Purine metabolism
+Nucleotide metabolism,K01487,"guaD, GDA",guanine deaminase [EC:3.5.4.3],,Purine metabolism
+Nucleotide metabolism,K00087,"ygeS, xdhA",xanthine dehydrogenase molybdenum-binding subunit [EC:1.17.1.4],,Purine metabolism
+Nucleotide metabolism,K13479,"ygeT, xdhB",xanthine dehydrogenase FAD-binding subunit [EC:1.17.1.4],,Purine metabolism
+Nucleotide metabolism,K01939,"purA, ADSS",adenylosuccinate synthase [EC:6.3.4.4],,Purine metabolism
+Nucleotide metabolism,K01756,"purB, ADSL",adenylosuccinate lyase [EC:4.3.2.2],,Purine metabolism
+Nucleotide metabolism,K00939,"adk, AK",adenylate kinase [EC:2.7.4.3],,Purine metabolism
+Nucleotide metabolism,K09903,pyrH,uridylate kinase [EC:2.7.4.22],,Pyrimidine metabolism
+Nucleotide metabolism,K00940,"ndk, NME",nucleoside-diphosphate kinase [EC:2.7.4.6],,Pyrimidine metabolism
+Nucleotide metabolism,K06287,yhdE,nucleoside triphosphate pyrophosphatase [EC:3.6.1.-],,Pyrimidine metabolism
+Nucleotide metabolism,K00525,"E1.17.4.1A, nrdA, nrdE",ribonucleoside-diphosphate reductase alpha chain [EC:1.17.4.1],,Pyrimidine metabolism
+Nucleotide metabolism,K00526,"E1.17.4.1B, nrdB, nrdF",ribonucleoside-diphosphate reductase beta chain [EC:1.17.4.1],,Pyrimidine metabolism
+Nucleotide metabolism,K00560,"thyA, TYMS",thymidylate synthase [EC:2.1.1.45],,Pyrimidine metabolism
+Nucleotide metabolism,K00943,"tmk, DTYMK",dTMP kinase [EC:2.7.4.9],,Pyrimidine metabolism
+Nucleotide metabolism,K00756,pdp,pyrimidine-nucleoside phosphorylase [EC:2.4.2.2],,Other nucleotide metabolism
+Nucleotide metabolism,K00759,APRT,adenine phosphoribosyltransferase [EC:2.4.2.7],,Other nucleotide metabolism
+Nucleotide metabolism,K00760,hprT,hypoxanthine phosphoribosyltransferase [EC:2.4.2.8],,Other nucleotide metabolism
+Nucleotide metabolism,K00761,upp,uracil phosphoribosyltransferase [EC:2.4.2.9],,Other nucleotide metabolism
+Nucleotide metabolism,K00876,udk,uridine kinase [EC:2.7.1.48],,Other nucleotide metabolism
+Nucleotide metabolism,K00945,cmk,CMP/dCMP kinase [EC:2.7.4.25],,Other nucleotide metabolism
+Nucleotide metabolism,K01250,rihA,pyrimidine-specific ribonucleoside hydrolase [EC:3.2.2.-],,Other nucleotide metabolism
+Nucleotide metabolism,K01485,codA,cytosine/creatinine deaminase [EC:3.5.4.1 3.5.4.21],,Other nucleotide metabolism
+Nucleotide metabolism,K01486,ade,adenine deaminase [EC:3.5.4.2],,Other nucleotide metabolism
+Nucleotide metabolism,K01489,cdd,cytidine deaminase [EC:3.5.4.5],,Other nucleotide metabolism
+Nucleotide metabolism,K01493,comEB,dCMP deaminase [EC:3.5.4.12],,Other nucleotide metabolism
+Nucleotide metabolism,K01529,yjjX,inosine/xanthosine triphosphatase [EC:3.6.1.73],,Other nucleotide metabolism
+Nucleotide metabolism,K01937,pyrG,CTP synthase [EC:6.3.4.2],,Other nucleotide metabolism
+Nucleotide metabolism,K02825,pyrR,pyrimidine operon attenuation protein / uracil phosphoribosyltransferase [EC:2.4.2.9],,Other nucleotide metabolism
+Nucleotide metabolism,K03816,xpt,xanthine phosphoribosyltransferase [EC:2.4.2.22],,Other nucleotide metabolism
+DNA Replication,K02338,dnaN,DNA polymerase III subunit beta [EC:2.7.7.7],,DNA polymerase III holoenzyme
+DNA Replication,K02342,dnaQ,DNA polymerase III subunit epsilon [EC:2.7.7.7],,DNA polymerase III holoenzyme
+DNA Replication,K02337,dnaE,DNA polymerase III subunit alpha [EC:2.7.7.7],,DNA polymerase III holoenzyme
+DNA Replication,K03763,polC,"DNA polymerase III subunit alpha, Gram-positive type [EC:2.7.7.7]",,DNA polymerase III holoenzyme
+DNA Replication,K02343,dnaX,DNA polymerase III subunit gamma/tau [EC:2.7.7.7],,DNA polymerase III holoenzyme
+DNA Replication,K02340,holA,DNA polymerase III subunit delta [EC:2.7.7.7],,DNA polymerase III holoenzyme
+DNA Replication,K02341,holB,DNA polymerase III subunit delta' [EC:2.7.7.7],,DNA polymerase III holoenzyme
+DNA Replication,K02314,dnaB,replicative DNA helicase [EC:5.6.2.3],,Helicase
+DNA Replication,K02316,dnaG,DNA primase [EC:2.7.7.101],,Primase
+DNA Replication,K03111,ssb,single-strand DNA-binding protein,,SSB
+DNA Replication,K03469,"rnhA, RNASEH1",ribonuclease HI [EC:3.1.26.4],,RNaseH
+DNA Replication,K03470,rnhB,ribonuclease HII [EC:3.1.26.4],,RNaseH
+DNA Replication,K03471,rnhC,ribonuclease HIII [EC:3.1.26.4],,RNaseH
+DNA Replication,K02335,polA,DNA polymerase I [EC:2.7.7.7],,DNA polymerase I
+DNA Replication,K01972,"E6.5.1.2, ligA, ligB",DNA ligase (NAD+) [EC:6.5.1.2],,DNA ligase
+Nucleotide excision repair,K03701,uvrA,excinuclease ABC subunit A,,Prokaryotic type nucleotide excision repair
+Nucleotide excision repair,K03702,uvrB,excinuclease ABC subunit B,,Prokaryotic type nucleotide excision repair
+Nucleotide excision repair,K03703,uvrC,excinuclease ABC subunit C,,Prokaryotic type nucleotide excision repair
+Nucleotide excision repair,K03657,"uvrD, pcrA",ATP-dependent DNA helicase UvrD/PcrA [EC:5.6.2.4],,Prokaryotic type nucleotide excision repair
+Nucleotide excision repair,K03723,mfd,transcription-repair coupling factor (superfamily II helicase) [EC:5.6.2.4],,Prokaryotic type nucleotide excision repair
+Nucleotide excision repair,K02335,polA,DNA polymerase I [EC:2.7.7.7],,Prokaryotic type nucleotide excision repair
+Nucleotide excision repair,K01972,"E6.5.1.2, ligA, ligB",DNA ligase (NAD+) [EC:6.5.1.2],,Prokaryotic type nucleotide excision repair
+Biosynthesis of amino acids,K01652,"E2.2.1.6L, ilvB, ilvG, ilvI",acetolactate synthase I/II/III large subunit [EC:2.2.1.6],,Pyruvate→Valine
+Biosynthesis of amino acids,K01653,"E2.2.1.6S, ilvH, ilvN",acetolactate synthase I/III small subunit [EC:2.2.1.6],,Pyruvate→Valine
+Biosynthesis of amino acids,K00053,ilvC,ketol-acid reductoisomerase [EC:1.1.1.86],,Pyruvate→Valine
+Biosynthesis of amino acids,K01687,ilvD,dihydroxy-acid dehydratase [EC:4.2.1.9],,Pyruvate→Valine
+Biosynthesis of amino acids,K00826,"E2.6.1.42, ilvE",branched-chain amino acid aminotransferase [EC:2.6.1.42],,Pyruvate→Valine
+Biosynthesis of amino acids,K01649,"leuA, IMS",2-isopropylmalate synthase [EC:2.3.3.13],,2-Oxoisovalerate→Leucine
+Biosynthesis of amino acids,K01703,"leuC, IPMI-L",3-isopropylmalate/(R)-2-methylmalate dehydratase large subunit [EC:4.2.1.33 4.2.1.35],,2-Oxoisovalerate→Leucine
+Biosynthesis of amino acids,K01704,"leuD, IPMI-S",3-isopropylmalate/(R)-2-methylmalate dehydratase small subunit [EC:4.2.1.33 4.2.1.35],,2-Oxoisovalerate→Leucine
+Biosynthesis of amino acids,K00052,"leuB, IMDH",3-isopropylmalate dehydrogenase [EC:1.1.1.85],,2-Oxoisovalerate→Leucine
+Biosynthesis of amino acids,K00826,"E2.6.1.42, ilvE",branched-chain amino acid aminotransferase [EC:2.6.1.42],,2-Oxoisovalerate→Leucine
+Biosynthesis of amino acids,K00812,aspB,aspartate aminotransferase [EC:2.6.1.1],,Oxaloacetate↔Aspartate
+Biosynthesis of amino acids,K00928,lysC,aspartate kinase [EC:2.7.2.4],,Aspartate→Lysine
+Biosynthesis of amino acids,K00133,asd,aspartate-semialdehyde dehydrogenase [EC:1.2.1.11],,Aspartate→Lysine
+Biosynthesis of amino acids,K00836,ectB,diaminobutyrate-2-oxoglutarate transaminase [EC:2.6.1.76],,Aspartate→Lysine
+Biosynthesis of amino acids,K01714,dapA,4-hydroxy-tetrahydrodipicolinate synthase [EC:4.3.3.7],,Aspartate→Lysine
+Biosynthesis of amino acids,K00215,dapB,4-hydroxy-tetrahydrodipicolinate reductase [EC:1.17.1.8],,Aspartate→Lysine
+Biosynthesis of amino acids,K10206,E2.6.1.83,LL-diaminopimelate aminotransferase [EC:2.6.1.83],,Aspartate→Lysine
+Biosynthesis of amino acids,K01778,dapF,diaminopimelate epimerase [EC:5.1.1.7],,Aspartate→Lysine
+Biosynthesis of amino acids,K01586,lysA,diaminopimelate decarboxylase [EC:4.1.1.20],,Aspartate→Lysine
+Biosynthesis of amino acids,K00928,lysC,aspartate kinase [EC:2.7.2.4],,Aspartate→Methionine
+Biosynthesis of amino acids,K00133,asd,aspartate-semialdehyde dehydrogenase [EC:1.2.1.11],,Aspartate→Methionine
+Biosynthesis of amino acids,K00003,hom,homoserine dehydrogenase [EC:1.1.1.3],,Aspartate→Methionine
+Biosynthesis of amino acids,K00651,metA,homoserine O-succinyltransferase/O-acetyltransferase [EC:2.3.1.46 2.3.1.31],,Aspartate→Methionine
+Biosynthesis of amino acids,K01739,metB,cystathionine gamma-synthase [EC:2.5.1.48],,Aspartate→Methionine
+Biosynthesis of amino acids,K14155,"patB, malY",cysteine-S-conjugate beta-lyase [EC:4.4.1.13],,Aspartate→Methionine
+Biosynthesis of amino acids,K00549,metE,5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase [EC:2.1.1.14],,Aspartate→Methionine
+Biosynthesis of amino acids,K24042,yitJ,methionine synthase / methylenetetrahydrofolate reductase (NADH) [EC:2.1.1.13 1.5.1.54],,Aspartate→Methionine
+Biosynthesis of amino acids,K00789,"metK, MAT",S-adenosylmethionine synthetase [EC:2.5.1.6],,Aspartate→Methionine
+Biosynthesis of amino acids,K17462,yrrT,putative AdoMet-dependent methyltransferase [EC:2.1.1.-],,Aspartate→Methionine
+Biosynthesis of amino acids,K01243,"mtnN, mtn, pfs",adenosylhomocysteine nucleosidase [EC:3.2.2.9],,Aspartate→Methionine
+Biosynthesis of amino acids,K07173,luxS,S-ribosylhomocysteine lyase [EC:4.4.1.21],,Aspartate→Methionine
+Biosynthesis of amino acids,K00928,lysC,aspartate kinase [EC:2.7.2.4],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K00133,asd,aspartate-semialdehyde dehydrogenase [EC:1.2.1.11],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K00003,hom,homoserine dehydrogenase [EC:1.1.1.3],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K00872,thrB,homoserine kinase [EC:2.7.1.39],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K02204,thrB2,homoserine kinase type II [EC:2.7.1.39],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K01733,thrC,threonine synthase [EC:4.2.3.1],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K01754,"E4.3.1.19, ilvA, tdcB",threonine dehydratase [EC:4.3.1.19],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K01652,"E2.2.1.6L, ilvB, ilvG, ilvI",acetolactate synthase I/II/III large subunit [EC:2.2.1.6],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K01653,"E2.2.1.6S, ilvH, ilvN",acetolactate synthase I/III small subunit [EC:2.2.1.6],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K00053,ilvC,ketol-acid reductoisomerase [EC:1.1.1.86],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K01687,ilvD,dihydroxy-acid dehydratase [EC:4.2.1.9],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K00826,"E2.6.1.42, ilvE",branched-chain amino acid aminotransferase [EC:2.6.1.42],,Aspartate→Isoleucine
+Biosynthesis of amino acids,K00812,aspB,aspartate aminotransferase [EC:2.6.1.1],,2-Oxoglutarate↔Clutamate
+Biosynthesis of amino acids,K01915,glnA,glutamine synthetase [EC:6.3.1.2],,Clutamate→Glutamine
+Biosynthesis of amino acids,K00620,argJ,glutamate N-acetyltransferase / amino-acid N-acetyltransferase [EC:2.3.1.35 2.3.1.1],,Clutamate→Ornithine
+Biosynthesis of amino acids,K00930,argB,acetylglutamate kinase [EC:2.7.2.8],,Clutamate→Ornithine
+Biosynthesis of amino acids,K00145,argC,N-acetyl-gamma-glutamyl-phosphate reductase [EC:1.2.1.38],,Clutamate→Ornithine
+Biosynthesis of amino acids,K00821,argD,acetylornithine/N-succinyldiaminopimelate aminotransferase [EC:2.6.1.11 2.6.1.17],,Clutamate→Ornithine
+Biosynthesis of amino acids,K01438,argE,acetylornithine deacetylase [EC:3.5.1.16],,Clutamate→Ornithine
+Biosynthesis of amino acids,K00620,argJ,glutamate N-acetyltransferase / amino-acid N-acetyltransferase [EC:2.3.1.35 2.3.1.1],,Clutamate→Ornithine
+Biosynthesis of amino acids,K00611,"OTC, argF, argI",ornithine carbamoyltransferase [EC:2.1.3.3],,Ornithine→Arginine
+Biosynthesis of amino acids,K01755,"argH, ASL",argininosuccinate lyase [EC:4.3.2.1],,Ornithine→Arginine
+Biosynthesis of amino acids,K01476,"rocF, arg",arginase [EC:3.5.3.1],,Ornithine→Arginine
+Biosynthesis of amino acids,K00931,proB,glutamate 5-kinase [EC:2.7.2.11],,Clutamate→Proline
+Biosynthesis of amino acids,K00147,proA,glutamate-5-semialdehyde dehydrogenase [EC:1.2.1.41],,Clutamate→Proline
+Biosynthesis of amino acids,K00286,proC,pyrroline-5-carboxylate reductase [EC:1.5.1.2],,Clutamate→Proline
+Biosynthesis of amino acids,K00058,"serA, PHGDH",D-3-phosphoglycerate dehydrogenase / 2-oxoglutarate reductase [EC:1.1.1.95 1.1.1.399],,Glycerate-3P→Serine
+Biosynthesis of amino acids,K00831,"serC, PSAT1",phosphoserine aminotransferase [EC:2.6.1.52],,Glycerate-3P→Serine
+Biosynthesis of amino acids,K25528,ysaA,phosphoserine phosphatase [EC:3.1.3.3],,Glycerate-3P→Serine
+Biosynthesis of amino acids,K00600,"glyA, SHMT",glycine hydroxymethyltransferase [EC:2.1.2.1],,Serine→Glycine
+Biosynthesis of amino acids,K00640,cysE,serine O-acetyltransferase [EC:2.3.1.30],,Serine→Cysteine
+Biosynthesis of amino acids,K01738,cysK,cysteine synthase [EC:2.5.1.47],,Serine→Cysteine
+Biosynthesis of amino acids,K13853,"aroG, aroA",3-deoxy-7-phosphoheptulonate synthase / chorismate mutase [EC:2.5.1.54 5.4.99.5],,Phosphoenolpyruvate→Chorisnate
+Biosynthesis of amino acids,K01735,aroB,3-dehydroquinate synthase [EC:4.2.3.4],,Phosphoenolpyruvate→Chorisnate
+Biosynthesis of amino acids,K03785,aroD,3-dehydroquinate dehydratase I [EC:4.2.1.10],,Phosphoenolpyruvate→Chorisnate
+Biosynthesis of amino acids,K00014,aroE,shikimate dehydrogenase [EC:1.1.1.25],,Phosphoenolpyruvate→Chorisnate
+Biosynthesis of amino acids,K00891,aroK,shikimate kinase [EC:2.7.1.71],,Phosphoenolpyruvate→Chorisnate
+Biosynthesis of amino acids,K00800,aroA,3-phosphoshikimate 1-carboxyvinyltransferase [EC:2.5.1.19],,Phosphoenolpyruvate→Chorisnate
+Biosynthesis of amino acids,K01736,aroC,chorismate synthase [EC:4.2.3.5],,Phosphoenolpyruvate→Chorisnate
+Biosynthesis of amino acids,K01657,trpE,anthranilate synthase component I [EC:4.1.3.27],,Chorisnate→Tryptophan
+Biosynthesis of amino acids,K00766,trpD,anthranilate phosphoribosyltransferase [EC:2.4.2.18],,Chorisnate→Tryptophan
+Biosynthesis of amino acids,K01817,trpF,phosphoribosylanthranilate isomerase [EC:5.3.1.24],,Chorisnate→Tryptophan
+Biosynthesis of amino acids,K01609,trpC,indole-3-glycerol phosphate synthase [EC:4.1.1.48],,Chorisnate→Tryptophan
+Biosynthesis of amino acids,K01695,trpA,tryptophan synthase alpha chain [EC:4.2.1.20],,Chorisnate→Tryptophan
+Biosynthesis of amino acids,K01696,trpB,tryptophan synthase beta chain [EC:4.2.1.20],,Chorisnate→Tryptophan
+Biosynthesis of amino acids,K06208,aroH,chorismate mutase [EC:5.4.99.5],,Chorisnate→Tyrosine
+Biosynthesis of amino acids,K04517,tyrA2,prephenate dehydrogenase [EC:1.3.1.12],,Chorisnate→Tyrosine
+Biosynthesis of amino acids,K06208,aroH,chorismate mutase [EC:5.4.99.5],,Chorisnate→Phenylalanine
+Biosynthesis of amino acids,K04518,pheA2,prephenate dehydratase [EC:4.2.1.51],,Chorisnate→Phenylalanine
+Biosynthesis of amino acids,K00615,"E2.2.1.1, tktA, tktB",transketolase [EC:2.2.1.1],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K00616,"TALDO1, talB, talA",transaldolase [EC:2.2.1.2],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K01783,"rpe, RPE",ribulose-phosphate 3-epimerase [EC:5.1.3.1],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K01807,rpiA,ribose 5-phosphate isomerase A [EC:5.3.1.6],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K01808,rpiB,ribose 5-phosphate isomerase B [EC:5.3.1.6],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K00948,"PRPS, prsA",ribose-phosphate pyrophosphokinase [EC:2.7.6.1],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K00765,hisG,ATP phosphoribosyltransferase [EC:2.4.2.17],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K02502,hisZ,ATP phosphoribosyltransferase regulatory subunit,,Fructose-6P→Histidine
+Biosynthesis of amino acids,K11755,hisIE,phosphoribosyl-AMP cyclohydrolase / phosphoribosyl-ATP pyrophosphohydrolase [EC:3.5.4.19 3.6.1.31],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K01814,hisA,phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase [EC:5.3.1.16],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K02500,hisF,imidazole glycerol-phosphate synthase subunit HisF [EC:4.3.2.10],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K01693,hisB,imidazoleglycerol-phosphate dehydratase [EC:4.2.1.19],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K00817,hisC,histidinol-phosphate aminotransferase [EC:2.6.1.9],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K04486,E3.1.3.15B,histidinol-phosphatase (PHP family) [EC:3.1.3.15],,Fructose-6P→Histidine
+Biosynthesis of amino acids,K00013,hisD,histidinol dehydrogenase [EC:1.1.1.23],,Fructose-6P→Histidine
+Flagellar Assembly,K02408,fliE,flagellar hook-basal body complex protein FliE,,Basal body
+Flagellar Assembly,K02409,fliF,flagellar M-ring protein FliF,,Basal body
+Flagellar Assembly,K02410,fliG,flagellar motor switch protein FliG,,Basal body
+Flagellar Assembly,K02411,fliH,flagellar assembly protein FliH,,Basal body
+Flagellar Assembly,K02412,fliI,flagellum-specific ATP synthase [EC:7.4.2.8],,Basal body
+Flagellar Assembly,K02413,fliJ,flagellar protein FliJ,,Basal body
+Flagellar Assembly,K02414,fliK,flagellar hook-length control protein FliK,,Basal body
+Flagellar Assembly,K02415,fliL,flagellar protein FliL,,Basal body
+Flagellar Assembly,K02416,fliM,flagellar motor switch protein FliM,,Basal body
+Flagellar Assembly,K02417,fliN,flagellar motor switch protein FliN,,Basal body
+Flagellar Assembly,K02418,"fliO, fliZ",flagellar protein FliO/FliZ,,Basal body
+Flagellar Assembly,K02419,fliP,flagellar biosynthesis protein FliP,,Basal body
+Flagellar Assembly,K02420,fliQ,flagellar biosynthesis protein FliQ,,Basal body
+Flagellar Assembly,K02421,fliR,flagellar biosynthesis protein FliR,,Basal body
+Flagellar Assembly,K02400,flhA,flagellar biosynthesis protein FlhA,,Basal body
+Flagellar Assembly,K02401,flhB,flagellar biosynthesis protein FlhB,,Basal body
+Flagellar Assembly,K02387,flgB,flagellar basal-body rod protein FlgB,,"Rod, P/L ring, hook"
+Flagellar Assembly,K02388,flgC,flagellar basal-body rod protein FlgC,,"Rod, P/L ring, hook"
+Flagellar Assembly,K02389,flgD,flagellar basal-body rod modification protein FlgD,,"Rod, P/L ring, hook"
+Flagellar Assembly,K02390,flgE,flagellar hook protein FlgE,,"Rod, P/L ring, hook"
+Flagellar Assembly,K02391,flgF,flagellar basal-body rod protein FlgF,,"Rod, P/L ring, hook"
+Flagellar Assembly,K02392,flgG,flagellar basal-body rod protein FlgG,,"Rod, P/L ring, hook"
+Flagellar Assembly,K02396,flgK,flagellar hook-associated protein 1,,Hook-filament junction
+Flagellar Assembly,K02397,flgL,flagellar hook-associated protein 3 FlgL,,Hook-filament junction
+Flagellar Assembly,K02406,"fliC, hag",flagellin,,Filament
+Flagellar Assembly,K02407,fliD,flagellar hook-associated protein 2,,Filament cap
+Flagellar Assembly,K02422,fliS,flagellar secretion chaperone FliS,,Filament cap
+Flagellar Assembly,K02423,fliT,flagellar protein FliT,,Filament cap
+Flagellar Assembly,K02556,motA,chemotaxis protein MotA,,Stator
+Flagellar Assembly,K02557,motB,chemotaxis protein MotB,,Stator
+Flagellar Assembly,K02398,flgM,negative regulator of flagellin synthesis FlgM,,Regulator
+Flagellar Assembly,K02405,fliA,RNA polymerase sigma factor FliA,,Regulator
+Flagellar Assembly,K03086,rpoD,RNA polymerase primary sigma factor,,Regulator
+Flagellar Assembly,K03092,rpoN,RNA polymerase sigma-54 factor,,Regulator
+ABC Transporters,K15553,ssuA,sulfonate transport system substrate-binding protein,,Alkanesulfonate
+ABC Transporters,K15554,ssuC,sulfonate transport system permease protein,,Alkanesulfonate
+ABC Transporters,K15555,ssuB,sulfonate transport system ATP-binding protein [EC:7.6.2.14],,Alkanesulfonate
+ABC Transporters,K02020,modA,molybdate transport system substrate-binding protein,,Molybdate
+ABC Transporters,K02018,modB,molybdate transport system permease protein,,Molybdate
+ABC Transporters,K02017,modC,molybdate transport system ATP-binding protein [EC:7.3.2.5],,Molybdate
+ABC Transporters,K02012,"afuA, fbpA",iron(III) transport system substrate-binding protein,,Iron(Ⅲ）
+ABC Transporters,K02011,"afuB, fbpB",iron(III) transport system permease protein,,Iron(Ⅲ）
+ABC Transporters,K02010,"afuC, fbpC",iron(III) transport system ATP-binding protein [EC:7.2.2.7],,Iron(Ⅲ）
+ABC Transporters,K02002,proX,glycine betaine/proline transport system substrate-binding protein,,Glycine betaine/Proline
+ABC Transporters,K02001,proW,glycine betaine/proline transport system permease protein,,Glycine betaine/Proline
+ABC Transporters,K02000,proV,glycine betaine/proline transport system ATP-binding protein [EC:7.6.2.9],,Glycine betaine/Proline
+ABC Transporters,K05845,opuC,osmoprotectant transport system substrate-binding protein,,Osmoprotectant
+ABC Transporters,K05846,opuBD,osmoprotectant transport system permease protein,,Osmoprotectant
+ABC Transporters,K05847,opuA,osmoprotectant transport system ATP-binding protein [EC:7.6.2.9],,Osmoprotectant
+ABC Transporters,K10117,msmE,raffinose/stachyose/melibiose transport system substrate-binding protein,,Raffinose/Stachyose/Melibiose
+ABC Transporters,K10119,msmG,raffinose/stachyose/melibiose transport system permease protein,,Raffinose/Stachyose/Melibiose
+ABC Transporters,K10112,"msmX, msmK, malK, sugC, ggtA, msiK",multiple sugar transport system ATP-binding protein [EC:7.5.2.-],,Raffinose/Stachyose/Melibiose
+ABC Transporters,K10227,"smoE, mtlE, mscE",polyol transport system substrate-binding protein,,Sorbitol/Mannitol
+ABC Transporters,K10228,"smoF, mtlF, mscF",polyol transport system permease protein,,Sorbitol/Mannitol
+ABC Transporters,K10229,"smoG, mtlG, mscG",polyol transport system permease protein,,Sorbitol/Mannitol
+ABC Transporters,K10112,"msmX, msmK, malK, sugC, ggtA, msiK",multiple sugar transport system ATP-binding protein [EC:7.5.2.-],,Sorbitol/Mannitol
+ABC Transporters,K10546,chvE,putative multiple sugar transport system substrate-binding protein,,Multiple Sugar
+ABC Transporters,K10547,gguB,putative multiple sugar transport system permease protein,,Multiple Sugar
+ABC Transporters,K10548,gguA,putative multiple sugar transport system ATP-binding protein [EC:7.5.2.-],,Multiple Sugar
+ABC Transporters,K07335,"bmpA, bmpB, tmpC",basic membrane protein A and related proteins,,Nucleoside
+ABC Transporters,K23535,nupB,general nucleoside transport system permease protein,,Nucleoside
+ABC Transporters,K23536,nupC,general nucleoside transport system permease protein,,Nucleoside
+ABC Transporters,K23537,nupA,general nucleoside transport system ATP-binding protein,,Nucleoside
+ABC Transporters,K10439,rbsB,ribose transport system substrate-binding protein,,Ribose/Autoinducer2/D-Xylose
+ABC Transporters,K10440,rbsC,ribose transport system permease protein,,Ribose/Autoinducer2/D-Xylose
+ABC Transporters,K10441,rbsA,ribose transport system ATP-binding protein [EC:7.5.2.7],,Ribose/Autoinducer2/D-Xylose
+ABC Transporters,K06726,rbsD,D-ribose pyranase [EC:5.4.99.62],,Ribose/Autoinducer2/D-Xylose
+ABC Transporters,K10543,xylF,D-xylose transport system substrate-binding protein,,D-Xylose
+ABC Transporters,K10544,xylH,D-xylose transport system permease protein,,D-Xylose
+ABC Transporters,K10545,xylG,D-xylose transport system ATP-binding protein [EC:7.5.2.10],,D-Xylose
+ABC Transporters,K02040,pstS,phosphate transport system substrate-binding protein,,Phosphate
+ABC Transporters,K02037,pstC,phosphate transport system permease protein,,Phosphate
+ABC Transporters,K02038,pstA,phosphate transport system permease protein,,Phosphate
+ABC Transporters,K02036,pstB,phosphate transport system ATP-binding protein [EC:7.3.2.1],,Phosphate
+ABC Transporters,K10036,glnH,glutamine transport system substrate-binding protein,,Glutamine
+ABC Transporters,K10037,glnP,glutamine transport system permease protein,,Glutamine
+ABC Transporters,K10038,glnQ,glutamine transport system ATP-binding protein [EC:7.4.2.1],,Glutamine
+ABC Transporters,K16957,tcyK,L-cystine transport system substrate-binding protein,,Cystine
+ABC Transporters,K16958,tcyL,L-cystine transport system permease protein,,Cystine
+ABC Transporters,K16959,tcyM,L-cystine transport system permease protein,,Cystine
+ABC Transporters,K16960,tcyN,L-cystine transport system ATP-binding protein [EC:7.4.2.1],,Cystine
+ABC Transporters,K01999,livK,branched-chain amino acid transport system substrate-binding protein,,Branched-chain amino acid
+ABC Transporters,K01997,livH,branched-chain amino acid transport system permease protein,,Branched-chain amino acid
+ABC Transporters,K01998,livM,branched-chain amino acid transport system permease protein,,Branched-chain amino acid
+ABC Transporters,K01995,livG,branched-chain amino acid transport system ATP-binding protein,,Branched-chain amino acid
+ABC Transporters,K01996,livF,branched-chain amino acid transport system ATP-binding protein,,Branched-chain amino acid
+ABC Transporters,K02073,metQ,D-methionine transport system substrate-binding protein,,D-Methionine
+ABC Transporters,K02072,metI,D-methionine transport system permease protein,,D-Methionine
+ABC Transporters,K02071,metN,D-methionine transport system ATP-binding protein,,D-Methionine
+ABC Transporters,K15580,"oppA, mppA",oligopeptide transport system substrate-binding protein,,Oligopeptide
+ABC Transporters,K15581,oppB,oligopeptide transport system permease protein,,Oligopeptide
+ABC Transporters,K15582,oppC,oligopeptide transport system permease protein,,Oligopeptide
+ABC Transporters,K15583,oppD,oligopeptide transport system ATP-binding protein,,Oligopeptide
+ABC Transporters,K10823,oppF,oligopeptide transport system ATP-binding protein,,Oligopeptide
+ABC Transporters,K16199,dppE,dipeptide transport system substrate-binding protein,,Dipeptide
+ABC Transporters,K16200,dppB1,dipeptide transport system permease protein,,Dipeptide
+ABC Transporters,K16201,dppC,dipeptide transport system permease protein,,Dipeptide
+ABC Transporters,K16202,dppD,dipeptide transport system ATP-binding protein,,Dipeptide
+ABC Transporters,K19975,mntC,manganese transport system substrate-binding protein,,Manganese
+ABC Transporters,K19976,mntB,manganese transport system permease protein,,Manganese
+ABC Transporters,K19973,mntA,manganese transport system ATP-binding protein [EC:7.2.2.5],,Manganese
+ABC Transporters,K09815,znuA,zinc transport system substrate-binding protein,,Zinc
+ABC Transporters,K09816,znuB,zinc transport system permease protein,,Zinc
+ABC Transporters,K09817,znuC,zinc transport system ATP-binding protein [EC:7.2.2.20],,Zinc
+ABC Transporters,K03523,bioY,biotin transport system substrate-specific component,,Biotin
+ABC Transporters,K16785,ecfT,energy-coupling factor transport system permease protein,,Biotin
+ABC Transporters,K16786,ecfA1,energy-coupling factor transport system ATP-binding protein [EC:7.-.-.-],,Biotin
+ABC Transporters,K16787,ecfA2,energy-coupling factor transport system ATP-binding protein [EC:7.-.-.-],,Biotin
+ABC Transporters,K09692,tagG,teichoic acid transport system permease protein,,Teichoic acid
+ABC Transporters,K09693,tagH,teichoic acid transport system ATP-binding protein [EC:7.5.2.4],,Teichoic acid
+ABC Transporters,K11632,"bceB, vraE",bacitracin transport system permease protein,,Bacitracin
+ABC Transporters,K11631,"bceA, vraD",bacitracin transport system ATP-binding protein,,Bacitracin
+ABC Transporters,K19084,"braE, bceB",bacitracin transport system permease protein,,Bacitracin
+ABC Transporters,K19083,"braD, bceA",bacitracin transport system ATP-binding protein,,Bacitracin
+ABC Transporters,K20460,"nukE, mcdE, sboE",lantibiotic transport system permease protein,,Lantibiotics
+ABC Transporters,K20461,"nukG, mcdG, sboG",lantibiotic transport system permease protein,,Lantibiotics
+ABC Transporters,K20459,"nukF, mcdF, sboF",lantibiotic transport system ATP-binding protein,,Lantibiotics
+Nitrogen Metabolism,K02575,"NRT2, narK, nrtP, nasA","MFS transporter, NNP family, nitrate/nitrite transporter",,"Nitrate (extracellular) →Nitrate, Nitrite (extracellular) →Nitrite"
+Nitrogen Metabolism,K00370,G,"nitrate reductase / nitrite oxidoreductase, alpha subunit [EC:1.7.5.1 1.7.99.-]",,Nitrite↔Nitrate
+Nitrogen Metabolism,K00371,"narH, narY, nxrB","nitrate reductase / nitrite oxidoreductase, beta subunit [EC:1.7.5.1 1.7.99.-]",,Nitrite↔Nitrate
+Nitrogen Metabolism,K00374,"narI, narV",nitrate reductase gamma subunit [EC:1.7.5.1 1.7.99.-],,Nitrite↔Nitrate
+Nitrogen Metabolism,K00368,nirK,nitrite reductase (NO-forming) [EC:1.7.2.1],,Nitrite→Nitric Oxide
+Nitrogen Metabolism,K01455,E3.5.1.49,formamidase [EC:3.5.1.49],,Formamide→Formate+Ammonia
+Nitrogen Metabolism,K01501,E3.5.5.1,nitrilase [EC:3.5.5.1],,Nitrile→Ammonia
+Nitrogen Metabolism,K00260,"gudB, rocG",glutamate dehydrogenase [EC:1.4.1.2],,Ammonia↔L-Glutameta
+Nitrogen Metabolism,K00262,"E1.4.1.4, gdhA",glutamate dehydrogenase (NADP+) [EC:1.4.1.4],,Ammonia↔L-Glutameta
+Nitrogen Metabolism,K01915,"glnA, GLUL",glutamine synthetase [EC:6.3.1.2],,"Ammonia→L-Glutamine, L-Glutameta→L-Glutamine"
+Sulfur Metabolism,K01011,"TST, MPST, sseA",thiosulfate/3-mercaptopyruvate sulfurtransferase [EC:2.8.1.1 2.8.1.2],,Thiosulfate→Sulfite
+Sulfur Metabolism,K00299,"ssuE, msuE",FMN reductase [EC:1.5.1.38],,Alkanesulfonate→Sulfite
+Sulfur Metabolism,K18367,CoADR,CoA-dependent NAD(P)H sulfur oxidoreductase [EC:1.8.1.18],,Sulfur→Sulfide

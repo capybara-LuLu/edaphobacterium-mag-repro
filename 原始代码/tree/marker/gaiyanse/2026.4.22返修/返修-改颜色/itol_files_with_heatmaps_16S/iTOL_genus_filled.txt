@@ -1,0 +1,51 @@
+TREE_COLORS
+SEPARATOR TAB
+DATASET_LABEL	Genus_Background
+COLOR	#000000
+DATA
+GCA_004294_1	range	#d6eadf	g__Casimicrobium
+GCA_005881_2	range	#fbe0e0	g__VBCG01
+GCA_036505_37	range	#fbe0e0	g__VBCG01
+GCA_005882_3	range	#b6b3d6	g__PALSA-1003
+GCA_035262_22	range	#b6b3d6	g__PALSA-1003
+GCA_016861_10	range	#fbe0e0	g__VBCG01
+GCA_035536_29	range	#fbe0e0	g__VBCG01
+GCA_035252_21	range	#fbe0e0	g__VBCG01
+GCA_018241_11	range	#fbe0e0	g__VBCG01
+GCA_036379_33	range	#fbe0e0	g__VBCG01
+GCA_036393_34	range	#fbe0e0	g__VBCG01
+GCA_016702_6	range	#fbe0e0	g__VBCG01
+GCA_035541_30	range	#e9687a	g__CAIWHR01
+GCA_035635_31	range	#e9687a	g__CAIWHR01
+GCA_036559_39	range	#fbe0e0	g__VBCG01
+GCA_963205_42	range	#fbe0e0	g__VBCG01
+GCA_015075_5	range	#fbe0e0	g__VBCG01
+GCA_009778_4	range	#58508d	g__UBA931
+GCA_031283_17	range	#58508d	g__UBA931
+GCA_031260_14	range	#58508d	g__UBA931
+GCA_031277_15	range	#58508d	g__UBA931
+GCA_031277_16	range	#58508d	g__UBA931
+GCA_035499_25	range	#b6b3d6	g__PALSA-1003
+GCA_035501_27	range	#b6b3d6	g__PALSA-1003
+GCA_035515_28	range	#b6b3d6	g__PALSA-1003
+GCA_036395_35	range	#b6b3d6	g__PALSA-1003
+SRR3246602_44	range	#eaeaea	g__Actimicrobium
+SRR3246602_45	range	#b6b3d6	g__PALSA-1003
+GCA_036491_36	range	#b6b3d6	g__PALSA-1003
+GCA_036270_32	range	#b6b3d6	g__PALSA-1003
+GCA_016720_9	range	#e9687a	g__CAIWHR01
+GCA_016716_8	range	#fbe0e0	g__VBCG01
+GCA_035278_23	range	#fbe0e0	g__VBCG01
+GCA_947477_41	range	#e9687a	g__CAIWHR01
+GCA_016710_7	range	#519999	g__PALSA-1005
+GCA_031430_19	range	#7bc0cd	g__JANMDS01
+GCA_036506_38	range	#b6b3d6	g__PALSA-1003
+GCF_039536_46	range	#b6b3d6	g__PALSA-1003
+GCA_937944_40	range	#3c9bc9	g__JANWWI01
+GCA_027492_12	range	#d6eadf	g__Casimicrobium
+GCA_031410_18	range	#fbe0e0	g__VBCG01
+GCA_035501_26	range	#b6b3d6	g__PALSA-1003
+GCA_033578_20	range	#3c9bc9	g__JANWWI01
+GCF_009746_43	range	#d6eadf	g__Casimicrobium
+GCA_029571_13	range	#d6eadf	g__Casimicrobium
+GCA_035398_24	range	#d6eadf	g__Casimicrobium

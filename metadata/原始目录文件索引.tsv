@@ -1,0 +1,84 @@
+本教程原始代码目录内的相对路径	字节
+5.27提交的/Fig1-4/Fig.1.pdf	166189
+5.27提交的/Fig1-4/Fig.2.pdf	90813
+5.27提交的/Fig1-4/Fig.3.pdf	188678
+5.27提交的/Fig1-4/Fig.4.pdf	178612
+5.27提交的/Supplementary materials/S-Supplementary materials.docx	751869
+5.27提交的/Supplementary materials/S1-checkM2.xlsx	25877
+5.27提交的/Supplementary materials/S2-KEGG_mypath.xlsx	136044
+5.27提交的/Supplementary materials/S3-fastani_result.xlsx	601115
+5.27提交的/Supplementary materials/S4-aai_all_vs_all.xlsx	2612340
+5.27提交的/Supplementary materials/S5-Habitat Distribution.xlsx	18115989
+5.27提交的/Supplementary materials/S6-organism.xlsx	4266635
+5.27提交的/Supplementary materials/S7-KEGG_KO_Matrix_Sorted.xlsx	586924
+5.27提交的/Supplementary materials/S8-GUNC-based assessment of potential chimerism and contamination for the five MAGs assigned to Edaphobacterium.xlsx	10334
+5.27提交的/Table1-2/Table.1.docx	15349
+5.27提交的/Table1-2/Table.2.docx	15778
+distribution/classify_strict.py	5232
+distribution/delete_empty.py	810
+distribution/sandpiper1.1.0.per_acc_summary.csv.gz	3377843
+distribution/sandpiper_v1.1.9_g__PALSA-1003_gtdb_sample_coverage.csv	6100336
+distribution/shengtaifenbu/3.R	4501
+distribution/shengtaifenbu/bing1.R	2262
+distribution/shengtaifenbu/bing2.R	2611
+distribution/shengtaifenbu/calculate_abundance.py	743
+distribution/shengtaifenbu/soil_stats.py	1310
+distribution/shengtaifenbu/yunyu1.R	4030
+distribution/shengtaifenbu/去掉最大值-xly_clean_classified.csv	6726584
+kegg/2026.4.22 返修/gene_to_KO_45.txt	7750499
+kegg/2026.4.22 返修/ko_V2.py	2191
+kegg/merge/merge_ko.py	1104
+kegg/merge/to be merge.csv	11340
+kegg/new_genus_func_45.emapper.annotations.gz	15459410
+kegg/py/KO.py	2607
+kegg/py/gene_to_KO_45.txt	7724246
+kegg/通路/Filtered_SRR_NonZero.csv	33323
+kegg/通路/Merged_Function_Matrix.csv	93857
+kegg/通路/function.path.csv	44422
+kegg/通路/my-function.path.xlsx	32114
+kegg/通路2/2-Filtered_SRR_NonZero.csv	33323
+kegg/通路2/Merged_Function_Matrix (2).csv	92780
+kegg/通路2/精简/5个.xlsx	11377
+kegg/通路2/精简/Clean_mypath.csv	72244
+kegg/通路2/精简/Clean_mypath.xlsx	97050
+kegg/通路2/精简/Clean_mypath标黄.xlsx	85390
+tree/16s/mini-heatmap/117片叶子大树.txt	6776
+tree/16s/mini-heatmap/117！！！16S.3.0_exact117_onlyorder_keepstyle.R	8812
+tree/16s/mini-heatmap/aai_all_vs_all_renamed.txt	2823747
+tree/16s/mini-heatmap/fastani_result_renamed.txt	1046266
+tree/16s/mini-heatmap/s_change_cleaned_metadata.csv	52002
+tree/16s/mini-heatmap/selected_genomes_for_heatmap.csv	10760
+tree/16s/mini-heatmap/selected_genomes_for_heatmap_17.csv	396
+tree/16s/mini-heatmap/大树完整版-重跑1.0	10836
+tree/16s/mini-heatmap/！！！！17genomes_treeorder_heatmap_keepstyle_fixedinputs.R	10074
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/16S_phylo_tree_qinsi.treefile	2154
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/16S_tree_label_to_full_id_mapping.csv	3743
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/3.0-16S_phylo_tree_qinsi.treefile.R	12403
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/3.0_modified_fuzzy_swapped_dedup_colorstrip.R	11539
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/gtdbtk.bac120.user_msa.fasta.gz.treefile	11163
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/gtdbtk.bac120.user_msa.reduced_PALSA1003.treefile	3286
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps/iTOL_branch_colors.txt	9157
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps/iTOL_genus_colorstrip.txt	8925
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps/iTOL_genus_filled.txt	9658
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps/iTOL_heatmap_completeness.txt	5947
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps/iTOL_heatmap_contamination.txt	5762
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps/iTOL_labels_rename.txt	8470
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps/rename_check_table.tsv	18694
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps_16S/iTOL_branch_colors.txt	1991
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps_16S/iTOL_genus_colorstrip.txt	2030
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps_16S/iTOL_genus_filled.txt	1923
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps_16S/iTOL_heatmap_completeness.txt	1053
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps_16S/iTOL_heatmap_contamination.txt	1003
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps_16S/iTOL_labels_rename.txt	1587
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/itol_files_with_heatmaps_16S/rename_check_table.tsv	10942
+tree/marker/gaiyanse/2026.4.22返修/返修-改颜色/s_change_cleaned_metadata.csv	52002
+参考来源/GTDB_R226_files.tsv	7539
+参考来源/GTDB_search_314.tsv	8485
+参考来源/NCBI_downloads_21.tsv	2424
+参考来源/NCBI_found_files.tsv	1229
+表格清洗/1.0.py	2766
+表格清洗/aai_all_vs_all.txt.gz	660238
+表格清洗/fastani_result.txt.gz	181225
+表格清洗/rename_script.py	3540
+表格清洗/sedi_bac_new3_final.treefile	10360
+表格清洗/xly2_filter.csv	52840
